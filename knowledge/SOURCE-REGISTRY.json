@@ -1,0 +1,37 @@
+[
+  {
+    "name": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "role": "Workflow and TDD; approval, worktrees, plans, execution, review",
+    "license": "MIT",
+    "status": "public documentation reviewed; source code not vendored"
+  },
+  {
+    "name": "proyecto26/system-design-skills",
+    "url": "https://github.com/proyecto26/system-design-skills",
+    "role": "22 system-design skills, GUIDE reasoning, sizing and failure analysis",
+    "license": "MIT",
+    "status": "public documentation reviewed; source code not vendored"
+  },
+  {
+    "name": "tjboudreaux/cc-thinking-skills",
+    "url": "https://github.com/tjboudreaux/cc-thinking-skills",
+    "role": "28 thinking skills, router NONE/1/up to 3; scientific method and constraints",
+    "license": "MIT",
+    "status": "public documentation reviewed; source code not vendored"
+  },
+  {
+    "name": "donnemartin/system-design-primer",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "role": "Scalability tradeoffs, caching, partitioning, replication",
+    "license": "CC BY 4.0",
+    "status": "public documentation reviewed; source code not vendored"
+  },
+  {
+    "name": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "role": "Interactive diagrams and optional repository Architecture Diagnosis",
+    "license": "Apache-2.0 (verify per distributed artifact)",
+    "status": "public documentation reviewed; source code not vendored"
+  }
+]

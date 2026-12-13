@@ -1,0 +1,72 @@
+[
+  {
+    "from": "DDIA-010",
+    "to": "OSTEP-003",
+    "relation": "concurrency-precondition",
+    "reason": "Lost update requires concurrent interleavings",
+    "status": "engineering-reviewed; source-passage-verification-pending"
+  },
+  {
+    "from": "DDIA-011",
+    "to": "DDIA-012",
+    "relation": "transaction-boundary",
+    "reason": "Cross-row constraints require transaction isolation analysis",
+    "status": "engineering-reviewed; source-passage-verification-pending"
+  },
+  {
+    "from": "DDIA-018",
+    "to": "DDIA-012",
+    "relation": "atomicity-requirement",
+    "reason": "Dedupe marker and mutation must commit together",
+    "status": "engineering-reviewed; source-passage-verification-pending"
+  },
+  {
+    "from": "DDIA-013",
+    "to": "UDS-003",
+    "relation": "timeout-retry-coupling",
+    "reason": "Retry after ambiguous outcome must not duplicate side effects",
+    "status": "engineering-reviewed; source-passage-verification-pending"
+  },
+  {
+    "from": "DBI-005",
+    "to": "DBI-004",
+    "relation": "recovery-depends-on-log",
+    "reason": "Redo/undo needs durable ordered recovery log",
+    "status": "engineering-reviewed; source-passage-verification-pending"
+  },
+  {
+    "from": "OSTEP-008",
+    "to": "DBI-004",
+    "relation": "durability-parallel",
+    "reason": "Both depend on persistence ordering but have different layers",
+    "status": "engineering-reviewed; source-passage-verification-pending"
+  },
+  {
+    "from": "UDS-008",
+    "to": "PERF-004",
+    "relation": "overload-observability",
+    "reason": "Queue bounds must be tested against arrival and service rates",
+    "status": "engineering-reviewed; source-passage-verification-pending"
+  },
+  {
+    "from": "PERF-014",
+    "to": "PERF-006",
+    "relation": "benchmark-metric",
+    "reason": "Latency comparison needs distribution and percentile evidence",
+    "status": "engineering-reviewed; source-passage-verification-pending"
+  },
+  {
+    "from": "DDIA-018",
+    "to": "UDS-007",
+    "relation": "delivery-semantics",
+    "reason": "Duplicate delivery changes consumer side-effect requirements",
+    "status": "engineering-reviewed; source-passage-verification-pending"
+  },
+  {
+    "from": "DDIA-007",
+    "to": "DS4-006",
+    "relation": "consistency-model",
+    "reason": "Replica reads require client-visible consistency contract",
+    "status": "engineering-reviewed; source-passage-verification-pending"
+  }
+]

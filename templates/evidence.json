@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "task": "example",
+  "status": "NOT_RUN",
+  "checks": [
+    {
+      "name": "unit",
+      "command": "pytest -q",
+      "expected": "exit 0",
+      "observed": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "assumptions": [],
+  "risks": []
+}

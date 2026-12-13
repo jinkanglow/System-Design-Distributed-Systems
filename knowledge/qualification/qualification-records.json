@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "DDIA-001",
+    "mechanism": "Reliability as fault tolerance",
+    "source_anchor": "1. Reliable, Scalable, and Maintainable Applications",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: partial failure or crash",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: A successful HTTP response alone does not prove durable persistence",
+      "Target transition: Persist accepted operations before acknowledging; define restart recovery point"
+    ],
+    "invariants": [
+      "Observable contract for Reliability as fault tolerance: Persist accepted operations before acknowledging; define restart recovery point"
+    ],
+    "failure_paths": [
+      "A successful HTTP response alone does not prove durable persistence",
+      "Exercise: kill process after acknowledgement, restart, compare acknowledged IDs with recovered IDs"
+    ],
+    "technical_decision": "Persist accepted operations before acknowledging; define restart recovery point",
+    "implementation_pattern": "durable journal and restart replay",
+    "deterministic_test_plan": "kill process after acknowledgement, restart, compare acknowledged IDs with recovered IDs",
+    "acceptance_criteria": [
+      "Test passes: kill process after acknowledgement, restart, compare acknowledged IDs with recovered IDs",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (partial failure or crash); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-002",
+    "mechanism": "Scalability as workload-specific",
+    "source_anchor": "1. Reliable, Scalable, and Maintainable Applications",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: rising latency under traffic",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Adding replicas does not fix serialized database writes",
+      "Target transition: Scale the measured bottleneck rather than adding replicas by default"
+    ],
+    "invariants": [
+      "Observable contract for Scalability as workload-specific: Scale the measured bottleneck rather than adding replicas by default"
+    ],
+    "failure_paths": [
+      "Adding replicas does not fix serialized database writes",
+      "Exercise: hold request mix fixed, double concurrency, compare P99 and throughput"
+    ],
+    "technical_decision": "Scale the measured bottleneck rather than adding replicas by default",
+    "implementation_pattern": "load generator with request-mix and saturation counters",
+    "deterministic_test_plan": "hold request mix fixed, double concurrency, compare P99 and throughput",
+    "acceptance_criteria": [
+      "Test passes: hold request mix fixed, double concurrency, compare P99 and throughput",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (rising latency under traffic); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-003",
+    "mechanism": "Relational vs document vs graph models",
+    "source_anchor": "2. Data Models and Query Languages",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: domain model selection",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: A flexible schema is not automatically lower operational complexity",
+      "Target transition: Choose data model from access paths and update atomicity"
+    ],
+    "invariants": [
+      "Observable contract for Relational vs document vs graph models: Choose data model from access paths and update atomicity"
+    ],
+    "failure_paths": [
+      "A flexible schema is not automatically lower operational complexity",
+      "Exercise: run representative read/update queries on identical datasets and compare correctness and plans"
+    ],
+    "technical_decision": "Choose data model from access paths and update atomicity",
+    "implementation_pattern": "relational joins vs document aggregate vs graph traversal prototype",
+    "deterministic_test_plan": "run representative read/update queries on identical datasets and compare correctness and plans",
+    "acceptance_criteria": [
+      "Test passes: run representative read/update queries on identical datasets and compare correctness and plans",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (domain model selection); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-004",
+    "mechanism": "Index amplification",
+    "source_anchor": "3. Storage and Retrieval",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: slow queries or expensive writes",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Indexing every column can make writes slower",
+      "Target transition: Reject indexes whose write cost exceeds observed read benefit"
+    ],
+    "invariants": [
+      "Observable contract for Index amplification: Reject indexes whose write cost exceeds observed read benefit"
+    ],
+    "failure_paths": [
+      "Indexing every column can make writes slower",
+      "Exercise: run fixed inserts with and without candidate index, compare writes and query plan"
+    ],
+    "technical_decision": "Reject indexes whose write cost exceeds observed read benefit",
+    "implementation_pattern": "EXPLAIN plan plus write-amplification instrumentation",
+    "deterministic_test_plan": "run fixed inserts with and without candidate index, compare writes and query plan",
+    "acceptance_criteria": [
+      "Test passes: run fixed inserts with and without candidate index, compare writes and query plan",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (slow queries or expensive writes); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-005",
+    "mechanism": "LSM vs B-tree storage tradeoffs",
+    "source_anchor": "3. Storage and Retrieval",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: high write throughput and compaction stalls",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Sequential writes do not guarantee consistently low read latency",
+      "Target transition: Select LSM or B-tree against write/read/range-scan workload"
+    ],
+    "invariants": [
+      "Observable contract for LSM vs B-tree storage tradeoffs: Select LSM or B-tree against write/read/range-scan workload"
+    ],
+    "failure_paths": [
+      "Sequential writes do not guarantee consistently low read latency",
+      "Exercise: replay same mixed workload; record tail latency and amplification"
+    ],
+    "technical_decision": "Select LSM or B-tree against write/read/range-scan workload",
+    "implementation_pattern": "storage-engine workload harness with compaction and page metrics",
+    "deterministic_test_plan": "replay same mixed workload; record tail latency and amplification",
+    "acceptance_criteria": [
+      "Test passes: replay same mixed workload; record tail latency and amplification",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (high write throughput and compaction stalls); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-006",
+    "mechanism": "Schema evolution and compatibility",
+    "source_anchor": "4. Encoding and Evolution",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: rolling deployment with old/new clients",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: A database migration passing alone does not prove client compatibility",
+      "Target transition: Deploy expand-migrate-contract schema changes"
+    ],
+    "invariants": [
+      "Observable contract for Schema evolution and compatibility: Deploy expand-migrate-contract schema changes"
+    ],
+    "failure_paths": [
+      "A database migration passing alone does not prove client compatibility",
+      "Exercise: old writer/new reader and new writer/old reader roundtrip compatibility tests"
+    ],
+    "technical_decision": "Deploy expand-migrate-contract schema changes",
+    "implementation_pattern": "dual-version serializer and backward-compatible migration",
+    "deterministic_test_plan": "old writer/new reader and new writer/old reader roundtrip compatibility tests",
+    "acceptance_criteria": [
+      "Test passes: old writer/new reader and new writer/old reader roundtrip compatibility tests",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (rolling deployment with old/new clients); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-007",
+    "mechanism": "Replication lag",
+    "source_anchor": "5. Replication",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: read-after-write requirements",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: More replicas do not imply stronger consistency",
+      "Target transition: Route read-after-write requests to an acknowledged-consistent read path"
+    ],
+    "invariants": [
+      "Observable contract for Replication lag: Route read-after-write requests to an acknowledged-consistent read path"
+    ],
+    "failure_paths": [
+      "More replicas do not imply stronger consistency",
+      "Exercise: pause follower replication and assert session never observes stale own write"
+    ],
+    "technical_decision": "Route read-after-write requests to an acknowledged-consistent read path",
+    "implementation_pattern": "session token or leader read after write",
+    "deterministic_test_plan": "pause follower replication and assert session never observes stale own write",
+    "acceptance_criteria": [
+      "Test passes: pause follower replication and assert session never observes stale own write",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (read-after-write requirements); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-008",
+    "mechanism": "Leader failover and split brain",
+    "source_anchor": "5. Replication",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: leader election or primary switch",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Health-check success does not establish exclusive leadership",
+      "Target transition: Fence stale leaders using monotonically increasing epoch"
+    ],
+    "invariants": [
+      "Observable contract for Leader failover and split brain: Fence stale leaders using monotonically increasing epoch"
+    ],
+    "failure_paths": [
+      "Health-check success does not establish exclusive leadership",
+      "Exercise: promote new leader, replay old leader write, assert rejection"
+    ],
+    "technical_decision": "Fence stale leaders using monotonically increasing epoch",
+    "implementation_pattern": "epoch validation on every state-mutating write",
+    "deterministic_test_plan": "promote new leader, replay old leader write, assert rejection",
+    "acceptance_criteria": [
+      "Test passes: promote new leader, replay old leader write, assert rejection",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (leader election or primary switch); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-009",
+    "mechanism": "Hot partitions",
+    "source_anchor": "6. Partitioning",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: skewed tenant or key traffic",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Adding partitions does not divide one hot key",
+      "Target transition: Split skewed keys or isolate heavy tenants after measuring skew"
+    ],
+    "invariants": [
+      "Observable contract for Hot partitions: Split skewed keys or isolate heavy tenants after measuring skew"
+    ],
+    "failure_paths": [
+      "Adding partitions does not divide one hot key",
+      "Exercise: inject one hot key and verify no shard exceeds defined queue threshold"
+    ],
+    "technical_decision": "Split skewed keys or isolate heavy tenants after measuring skew",
+    "implementation_pattern": "per-partition throughput counters and shard-key remapping",
+    "deterministic_test_plan": "inject one hot key and verify no shard exceeds defined queue threshold",
+    "acceptance_criteria": [
+      "Test passes: inject one hot key and verify no shard exceeds defined queue threshold",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (skewed tenant or key traffic); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-010",
+    "mechanism": "Lost update",
+    "source_anchor": "7. Transactions",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Database supports conditional updates; read-modify-write crosses transactions"
+    ],
+    "state_transitions": [
+      "Observed defect: Concurrent writes overwrite an earlier committed increment",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "Concurrent 100 increments yield exactly +100; zero silently lost writes"
+    ],
+    "failure_paths": [
+      "Concurrent writes overwrite an earlier committed increment"
+    ],
+    "technical_decision": "Read current version and perform UPDATE ... WHERE version = expected_version, checking affected row count; retry boundedly on conflict",
+    "implementation_pattern": "SELECT balance,version; UPDATE account SET balance=?,version=version+1 WHERE id=? AND version=?",
+    "deterministic_test_plan": "Use two independent connections synchronized after reading the same initial version; assert both increments are represented, not merely that both HTTP requests returned 200",
+    "acceptance_criteria": [
+      "Concurrent 100 increments yield exactly +100; zero silently lost writes",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "A transaction committing does not imply lost-update prevention at every isolation level",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-011",
+    "mechanism": "Write skew",
+    "source_anchor": "7. Transactions",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Cross-row invariant cannot be expressed as simple per-row uniqueness"
+    ],
+    "state_transitions": [
+      "Observed defect: Two transactions update disjoint rows after reading shared predicate",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "No committed state violates the aggregate constraint"
+    ],
+    "failure_paths": [
+      "Two transactions update disjoint rows after reading shared predicate"
+    ],
+    "technical_decision": "Enforce predicate with serializable transaction or materialized constraint and retry serialization failures",
+    "implementation_pattern": "BEGIN SERIALIZABLE; SELECT ...; UPDATE ...; COMMIT; retry serialization failure",
+    "deterministic_test_plan": "Run two barrier-synchronized transactions reading same invariant; both attempt disjoint writes; assert global predicate remains true",
+    "acceptance_criteria": [
+      "No committed state violates the aggregate constraint",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "Snapshot isolation can permit write skew despite each transaction updating a different row",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-012",
+    "mechanism": "Transactional atomicity",
+    "source_anchor": "7. Transactions",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: multi-table mutation",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: An ORM transaction wrapper cannot cover external API calls",
+      "Target transition: Commit all local business mutations or none"
+    ],
+    "invariants": [
+      "Observable contract for Transactional atomicity: Commit all local business mutations or none"
+    ],
+    "failure_paths": [
+      "An ORM transaction wrapper cannot cover external API calls",
+      "Exercise: raise exception between debit and credit and assert unchanged balances"
+    ],
+    "technical_decision": "Commit all local business mutations or none",
+    "implementation_pattern": "single ACID transaction with explicit rollback",
+    "deterministic_test_plan": "raise exception between debit and credit and assert unchanged balances",
+    "acceptance_criteria": [
+      "Test passes: raise exception between debit and credit and assert unchanged balances",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (multi-table mutation); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-013",
+    "mechanism": "Timeout ambiguity",
+    "source_anchor": "8. The Trouble with Distributed Systems",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Remote endpoint offers idempotency contract or status lookup"
+    ],
+    "state_transitions": [
+      "Observed defect: Client times out after remote operation may have committed",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "No duplicate external action under lost responses"
+    ],
+    "failure_paths": [
+      "Client times out after remote operation may have committed"
+    ],
+    "technical_decision": "Use stable operation idempotency key and query/reconcile UNKNOWN outcome; do not infer failure from timeout",
+    "implementation_pattern": "POST with Idempotency-Key; persist operation state; GET /operations/{id} on UNKNOWN",
+    "deterministic_test_plan": "Drop response after server commit; retry same key; assert one durable operation and consistent result",
+    "acceptance_criteria": [
+      "No duplicate external action under lost responses",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "Timeout means missing knowledge, not confirmed rollback",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-014",
+    "mechanism": "Linearizability",
+    "source_anchor": "9. Consistency and Consensus",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: real-time ordering required",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Eventually consistent reads cannot promise immediate visibility",
+      "Target transition: Use linearizable primitive only for operations needing real-time order"
+    ],
+    "invariants": [
+      "Observable contract for Linearizability: Use linearizable primitive only for operations needing real-time order"
+    ],
+    "failure_paths": [
+      "Eventually consistent reads cannot promise immediate visibility",
+      "Exercise: run concurrent histories and reject histories lacking linearization points"
+    ],
+    "technical_decision": "Use linearizable primitive only for operations needing real-time order",
+    "implementation_pattern": "compare-and-swap register or strongly consistent read",
+    "deterministic_test_plan": "run concurrent histories and reject histories lacking linearization points",
+    "acceptance_criteria": [
+      "Test passes: run concurrent histories and reject histories lacking linearization points",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (real-time ordering required); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-015",
+    "mechanism": "Consensus scope",
+    "source_anchor": "9. Consistency and Consensus",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: cluster coordination",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Consensus adds latency and operational complexity",
+      "Target transition: Limit consensus to shared decisions requiring ordered agreement"
+    ],
+    "invariants": [
+      "Observable contract for Consensus scope: Limit consensus to shared decisions requiring ordered agreement"
+    ],
+    "failure_paths": [
+      "Consensus adds latency and operational complexity",
+      "Exercise: partition minority and assert it cannot commit a conflicting configuration"
+    ],
+    "technical_decision": "Limit consensus to shared decisions requiring ordered agreement",
+    "implementation_pattern": "consensus-backed metadata/configuration store",
+    "deterministic_test_plan": "partition minority and assert it cannot commit a conflicting configuration",
+    "acceptance_criteria": [
+      "Test passes: partition minority and assert it cannot commit a conflicting configuration",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (cluster coordination); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-016",
+    "mechanism": "Batch replay",
+    "source_anchor": "10. Batch Processing",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: recomputable analytics",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Side-effectful jobs may not be replay-safe",
+      "Target transition: Make batch jobs replayable with checkpoint and deterministic outputs"
+    ],
+    "invariants": [
+      "Observable contract for Batch replay: Make batch jobs replayable with checkpoint and deterministic outputs"
+    ],
+    "failure_paths": [
+      "Side-effectful jobs may not be replay-safe",
+      "Exercise: crash after sink write before checkpoint and rerun without duplicate final output"
+    ],
+    "technical_decision": "Make batch jobs replayable with checkpoint and deterministic outputs",
+    "implementation_pattern": "checkpoint offset and idempotent sink write",
+    "deterministic_test_plan": "crash after sink write before checkpoint and rerun without duplicate final output",
+    "acceptance_criteria": [
+      "Test passes: crash after sink write before checkpoint and rerun without duplicate final output",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (recomputable analytics); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-017",
+    "mechanism": "Event-time windows",
+    "source_anchor": "11. Stream Processing",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: out-of-order events",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Window completeness cannot be assumed from wall clock",
+      "Target transition: Define event-time lateness and watermark semantics explicitly"
+    ],
+    "invariants": [
+      "Observable contract for Event-time windows: Define event-time lateness and watermark semantics explicitly"
+    ],
+    "failure_paths": [
+      "Window completeness cannot be assumed from wall clock",
+      "Exercise: deliver out-of-order events around watermark and verify inclusion/rejection rules"
+    ],
+    "technical_decision": "Define event-time lateness and watermark semantics explicitly",
+    "implementation_pattern": "watermark-aware window aggregation with late-event policy",
+    "deterministic_test_plan": "deliver out-of-order events around watermark and verify inclusion/rejection rules",
+    "acceptance_criteria": [
+      "Test passes: deliver out-of-order events around watermark and verify inclusion/rejection rules",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (out-of-order events); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DDIA-018",
+    "mechanism": "Exactly-once effect vs delivery",
+    "source_anchor": "11. Stream Processing",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Message identity is stable across retries; local atomic store exists"
+    ],
+    "state_transitions": [
+      "Observed defect: At-least-once delivery causes duplicate business effects",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "Duplicate messages do not duplicate local business effects"
+    ],
+    "failure_paths": [
+      "At-least-once delivery causes duplicate business effects"
+    ],
+    "technical_decision": "Persist consumer dedupe key and business mutation in one local transaction; acknowledge after commit",
+    "implementation_pattern": "BEGIN; INSERT INTO processed_messages(message_id) ... ON CONFLICT DO NOTHING; conditional business mutation; COMMIT",
+    "deterministic_test_plan": "Deliver same message twice, crash between commit and acknowledgement, redeliver; assert one durable effect",
+    "acceptance_criteria": [
+      "Duplicate messages do not duplicate local business effects",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "Exactly-once broker delivery does not ensure exactly-once external side effects",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-001",
+    "mechanism": "B-tree page splits",
+    "source_anchor": "2. B-Tree Basics / 4. Implementing B-Trees",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: random insert workload",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Monotonic keys can create contention at rightmost page",
+      "Target transition: Preserve B-tree search ordering through splits"
+    ],
+    "invariants": [
+      "Observable contract for B-tree page splits: Preserve B-tree search ordering through splits"
+    ],
+    "failure_paths": [
+      "Monotonic keys can create contention at rightmost page",
+      "Exercise: insert sorted and reverse-sorted keys; verify lookup and full-order scan after each split"
+    ],
+    "technical_decision": "Preserve B-tree search ordering through splits",
+    "implementation_pattern": "copy-on-write or latched page split with parent separator update",
+    "deterministic_test_plan": "insert sorted and reverse-sorted keys; verify lookup and full-order scan after each split",
+    "acceptance_criteria": [
+      "Test passes: insert sorted and reverse-sorted keys; verify lookup and full-order scan after each split",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (random insert workload); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-002",
+    "mechanism": "On-disk format invariants",
+    "source_anchor": "3. File Formats",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: binary storage formats",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: A valid parser on good inputs says nothing about corruption recovery",
+      "Target transition: Version and checksum on-disk pages before decoding"
+    ],
+    "invariants": [
+      "Observable contract for On-disk format invariants: Version and checksum on-disk pages before decoding"
+    ],
+    "failure_paths": [
+      "A valid parser on good inputs says nothing about corruption recovery",
+      "Exercise: mutate every header field and assert deterministic corruption error"
+    ],
+    "technical_decision": "Version and checksum on-disk pages before decoding",
+    "implementation_pattern": "header magic, version, length and checksum validation",
+    "deterministic_test_plan": "mutate every header field and assert deterministic corruption error",
+    "acceptance_criteria": [
+      "Test passes: mutate every header field and assert deterministic corruption error",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (binary storage formats); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-003",
+    "mechanism": "Buffer pool eviction",
+    "source_anchor": "5. Transaction Processing and Recovery",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: database memory pressure",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: More cache may not help write contention",
+      "Target transition: Select eviction policy using measured cache miss and dirty-page cost"
+    ],
+    "invariants": [
+      "Observable contract for Buffer pool eviction: Select eviction policy using measured cache miss and dirty-page cost"
+    ],
+    "failure_paths": [
+      "More cache may not help write contention",
+      "Exercise: scan larger-than-cache dataset then hot key; compare hit rate and stalls"
+    ],
+    "technical_decision": "Select eviction policy using measured cache miss and dirty-page cost",
+    "implementation_pattern": "buffer pool counters and bounded dirty flush queue",
+    "deterministic_test_plan": "scan larger-than-cache dataset then hot key; compare hit rate and stalls",
+    "acceptance_criteria": [
+      "Test passes: scan larger-than-cache dataset then hot key; compare hit rate and stalls",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (database memory pressure); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-004",
+    "mechanism": "Write-ahead logging",
+    "source_anchor": "5. Transaction Processing and Recovery",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Engine controls WAL and storage barriers; fsync semantics known"
+    ],
+    "state_transitions": [
+      "Observed defect: Acknowledged writes disappear after process crash",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "Every acknowledged commit survives simulated restart"
+    ],
+    "failure_paths": [
+      "Acknowledged writes disappear after process crash"
+    ],
+    "technical_decision": "Write redo record before dirty data page and fsync per durability contract; replay durable log on restart",
+    "implementation_pattern": "append WAL record -> fsync WAL -> commit acknowledgment -> async page flush",
+    "deterministic_test_plan": "Inject termination after log sync and before page flush; restart and verify committed record exists",
+    "acceptance_criteria": [
+      "Every acknowledged commit survives simulated restart",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "A log file existing without durable ordering does not prove crash safety",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-005",
+    "mechanism": "Recovery redo and undo",
+    "source_anchor": "5. Transaction Processing and Recovery",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Recovery metadata identifies commit and page replay progress"
+    ],
+    "state_transitions": [
+      "Observed defect: Crash leaves pages and log at inconsistent recovery point",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "Recovery is repeatable and respects commit boundary"
+    ],
+    "failure_paths": [
+      "Crash leaves pages and log at inconsistent recovery point"
+    ],
+    "technical_decision": "Replay committed redo and undo incomplete transactions using transaction markers and page LSN",
+    "implementation_pattern": "WAL records with txid, LSN, commit; redo committed records, undo incomplete changes",
+    "deterministic_test_plan": "Terminate at each write boundary, recover twice, assert committed state and recovery idempotence",
+    "acceptance_criteria": [
+      "Recovery is repeatable and respects commit boundary",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "Blind replay of all operations may reapply uncommitted changes",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-006",
+    "mechanism": "LSM compaction debt",
+    "source_anchor": "7. Log-Structured Storage",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: write-heavy storage",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Initial burst benchmark can conceal long-term cost",
+      "Target transition: Throttle write ingestion when compaction backlog exceeds capacity"
+    ],
+    "invariants": [
+      "Observable contract for LSM compaction debt: Throttle write ingestion when compaction backlog exceeds capacity"
+    ],
+    "failure_paths": [
+      "Initial burst benchmark can conceal long-term cost",
+      "Exercise: sustain writes above compaction rate and assert bounded backlog via throttling"
+    ],
+    "technical_decision": "Throttle write ingestion when compaction backlog exceeds capacity",
+    "implementation_pattern": "LSM level-size and pending-compaction budget",
+    "deterministic_test_plan": "sustain writes above compaction rate and assert bounded backlog via throttling",
+    "acceptance_criteria": [
+      "Test passes: sustain writes above compaction rate and assert bounded backlog via throttling",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (write-heavy storage); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-007",
+    "mechanism": "Failure detector uncertainty",
+    "source_anchor": "Failure Detection (distributed systems part)",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: distributed membership",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: A delayed healthy node can be mistaken for failed",
+      "Target transition: Treat heartbeat timeout as suspicion rather than proof of failure"
+    ],
+    "invariants": [
+      "Observable contract for Failure detector uncertainty: Treat heartbeat timeout as suspicion rather than proof of failure"
+    ],
+    "failure_paths": [
+      "A delayed healthy node can be mistaken for failed",
+      "Exercise: delay heartbeats without crashing nodes; assert no conflicting ownership"
+    ],
+    "technical_decision": "Treat heartbeat timeout as suspicion rather than proof of failure",
+    "implementation_pattern": "phi or bounded suspicion detector with quorum confirmation",
+    "deterministic_test_plan": "delay heartbeats without crashing nodes; assert no conflicting ownership",
+    "acceptance_criteria": [
+      "Test passes: delay heartbeats without crashing nodes; assert no conflicting ownership",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (distributed membership); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-008",
+    "mechanism": "Leader election term fencing",
+    "source_anchor": "Leader Election (distributed systems part)",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: concurrent leaders",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Leader election alone without fencing can leave stale writes",
+      "Target transition: Reject stale term and stale log leader writes"
+    ],
+    "invariants": [
+      "Observable contract for Leader election term fencing: Reject stale term and stale log leader writes"
+    ],
+    "failure_paths": [
+      "Leader election alone without fencing can leave stale writes",
+      "Exercise: restart old candidate with lower term; assert writes and votes rejected"
+    ],
+    "technical_decision": "Reject stale term and stale log leader writes",
+    "implementation_pattern": "term-index checks and durable election metadata",
+    "deterministic_test_plan": "restart old candidate with lower term; assert writes and votes rejected",
+    "acceptance_criteria": [
+      "Test passes: restart old candidate with lower term; assert writes and votes rejected",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (concurrent leaders); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-009",
+    "mechanism": "Consistency vs replication strategy",
+    "source_anchor": "Replication (distributed systems part)",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: read replica design",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Replication count alone does not define consistency",
+      "Target transition: Choose replication mode from read consistency and write availability requirements"
+    ],
+    "invariants": [
+      "Observable contract for Consistency vs replication strategy: Choose replication mode from read consistency and write availability requirements"
+    ],
+    "failure_paths": [
+      "Replication count alone does not define consistency",
+      "Exercise: partition replicas and assert observed reads satisfy documented guarantee"
+    ],
+    "technical_decision": "Choose replication mode from read consistency and write availability requirements",
+    "implementation_pattern": "leader/quorum read-write path with consistency tests",
+    "deterministic_test_plan": "partition replicas and assert observed reads satisfy documented guarantee",
+    "acceptance_criteria": [
+      "Test passes: partition replicas and assert observed reads satisfy documented guarantee",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (read replica design); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-010",
+    "mechanism": "Anti-entropy convergence",
+    "source_anchor": "Anti-Entropy and Dissemination (distributed systems part)",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: replica reconciliation",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Gossip dissemination does not imply immediate consistency",
+      "Target transition: Repair divergent replicas by comparing versioned ranges"
+    ],
+    "invariants": [
+      "Observable contract for Anti-entropy convergence: Repair divergent replicas by comparing versioned ranges"
+    ],
+    "failure_paths": [
+      "Gossip dissemination does not imply immediate consistency",
+      "Exercise: drop replication updates, reconnect and verify convergence"
+    ],
+    "technical_decision": "Repair divergent replicas by comparing versioned ranges",
+    "implementation_pattern": "Merkle/hash-range reconciliation with idempotent merge",
+    "deterministic_test_plan": "drop replication updates, reconnect and verify convergence",
+    "acceptance_criteria": [
+      "Test passes: drop replication updates, reconnect and verify convergence",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (replica reconciliation); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-011",
+    "mechanism": "Distributed commit blocking",
+    "source_anchor": "Distributed Transactions (distributed systems part)",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: cross-service atomic update",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Two-phase commit does not solve arbitrary external side effects",
+      "Target transition: Avoid holding distributed locks indefinitely during coordinator failure"
+    ],
+    "invariants": [
+      "Observable contract for Distributed commit blocking: Avoid holding distributed locks indefinitely during coordinator failure"
+    ],
+    "failure_paths": [
+      "Two-phase commit does not solve arbitrary external side effects",
+      "Exercise: kill coordinator after prepare and measure blocking/recovery behavior"
+    ],
+    "technical_decision": "Avoid holding distributed locks indefinitely during coordinator failure",
+    "implementation_pattern": "prepared transaction recovery with explicit coordinator decision log",
+    "deterministic_test_plan": "kill coordinator after prepare and measure blocking/recovery behavior",
+    "acceptance_criteria": [
+      "Test passes: kill coordinator after prepare and measure blocking/recovery behavior",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (cross-service atomic update); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DBI-012",
+    "mechanism": "Consensus quorum intersection",
+    "source_anchor": "Consensus (distributed systems part)",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: replicated state machine",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Majority vote without stable terms/log checks is insufficient",
+      "Target transition: Require intersecting quorums and log/term safety checks"
+    ],
+    "invariants": [
+      "Observable contract for Consensus quorum intersection: Require intersecting quorums and log/term safety checks"
+    ],
+    "failure_paths": [
+      "Majority vote without stable terms/log checks is insufficient",
+      "Exercise: partition 5 nodes 2/3 and assert only majority commits"
+    ],
+    "technical_decision": "Require intersecting quorums and log/term safety checks",
+    "implementation_pattern": "majority quorum election and commit index validation",
+    "deterministic_test_plan": "partition 5 nodes 2/3 and assert only majority commits",
+    "acceptance_criteria": [
+      "Test passes: partition 5 nodes 2/3 and assert only majority commits",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (replicated state machine); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "OSTEP-001",
+    "mechanism": "CPU virtualization",
+    "source_anchor": "7. CPU Scheduling",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: CPU-bound workers",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: High CPU utilization alone does not identify slow code",
+      "Target transition: Measure scheduler contention before increasing worker count"
+    ],
+    "invariants": [
+      "Observable contract for CPU virtualization: Measure scheduler contention before increasing worker count"
+    ],
+    "failure_paths": [
+      "High CPU utilization alone does not identify slow code",
+      "Exercise: oversubscribe CPU with runnable workers; record throughput and context switches"
+    ],
+    "technical_decision": "Measure scheduler contention before increasing worker count",
+    "implementation_pattern": "CPU scheduling counters and worker-pool limits",
+    "deterministic_test_plan": "oversubscribe CPU with runnable workers; record throughput and context switches",
+    "acceptance_criteria": [
+      "Test passes: oversubscribe CPU with runnable workers; record throughput and context switches",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (CPU-bound workers); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "OSTEP-002",
+    "mechanism": "Paging and TLB locality",
+    "source_anchor": "19. Translation Lookaside Buffers",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: large random access workload",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Algorithmic complexity alone does not predict cache behavior",
+      "Target transition: Improve locality when TLB misses dominate measured cost"
+    ],
+    "invariants": [
+      "Observable contract for Paging and TLB locality: Improve locality when TLB misses dominate measured cost"
+    ],
+    "failure_paths": [
+      "Algorithmic complexity alone does not predict cache behavior",
+      "Exercise: compare sequential vs random page access with equal memory footprint"
+    ],
+    "technical_decision": "Improve locality when TLB misses dominate measured cost",
+    "implementation_pattern": "page-touch benchmark and contiguous layout experiment",
+    "deterministic_test_plan": "compare sequential vs random page access with equal memory footprint",
+    "acceptance_criteria": [
+      "Test passes: compare sequential vs random page access with equal memory footprint",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (large random access workload); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "OSTEP-003",
+    "mechanism": "Concurrency interleavings",
+    "source_anchor": "26. Concurrency and Threads",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: shared mutable state",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Passing a single-thread test cannot establish thread safety",
+      "Target transition: Model shared-state interleavings before selecting synchronization"
+    ],
+    "invariants": [
+      "Observable contract for Concurrency interleavings: Model shared-state interleavings before selecting synchronization"
+    ],
+    "failure_paths": [
+      "Passing a single-thread test cannot establish thread safety",
+      "Exercise: force both threads to read same state then race writes; assert invariant"
+    ],
+    "technical_decision": "Model shared-state interleavings before selecting synchronization",
+    "implementation_pattern": "deterministic barriers around read/modify/write",
+    "deterministic_test_plan": "force both threads to read same state then race writes; assert invariant",
+    "acceptance_criteria": [
+      "Test passes: force both threads to read same state then race writes; assert invariant",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (shared mutable state); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "OSTEP-004",
+    "mechanism": "Locks and contention",
+    "source_anchor": "28. Locks",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: critical section throughput",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Adding a mutex everywhere can reduce throughput or deadlock",
+      "Target transition: Use shortest critical section that preserves invariants"
+    ],
+    "invariants": [
+      "Observable contract for Locks and contention: Use shortest critical section that preserves invariants"
+    ],
+    "failure_paths": [
+      "Adding a mutex everywhere can reduce throughput or deadlock",
+      "Exercise: run N threads and assert no lost updates, measure lock wait"
+    ],
+    "technical_decision": "Use shortest critical section that preserves invariants",
+    "implementation_pattern": "mutex around shared mutation and contention profiling",
+    "deterministic_test_plan": "run N threads and assert no lost updates, measure lock wait",
+    "acceptance_criteria": [
+      "Test passes: run N threads and assert no lost updates, measure lock wait",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (critical section throughput); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "OSTEP-005",
+    "mechanism": "Condition variables",
+    "source_anchor": "30. Condition Variables",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Threads share mutex-protected queue and condition variable"
+    ],
+    "state_transitions": [
+      "Observed defect: Consumer misses signal or wakes spuriously",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "Every enqueued item consumed once; no empty dequeue"
+    ],
+    "failure_paths": [
+      "Consumer misses signal or wakes spuriously"
+    ],
+    "technical_decision": "Protect queue predicate with same mutex as condition; wait in while loop and notify after state mutation",
+    "implementation_pattern": "with cv: while not queue: cv.wait(); item=queue.pop(0)",
+    "deterministic_test_plan": "Force consumer to wait, signal before and after enqueue, trigger spurious notification; verify no lost item or empty pop",
+    "acceptance_criteria": [
+      "Every enqueued item consumed once; no empty dequeue",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "Using if instead of while fails on spurious wakeups",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "OSTEP-006",
+    "mechanism": "Concurrency bugs",
+    "source_anchor": "32. Concurrency Bugs",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: deadlock and races",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Low observed failure rate is not proof of absence",
+      "Target transition: Classify deadlock, atomicity, and order violations separately"
+    ],
+    "invariants": [
+      "Observable contract for Concurrency bugs: Classify deadlock, atomicity, and order violations separately"
+    ],
+    "failure_paths": [
+      "Low observed failure rate is not proof of absence",
+      "Exercise: force inverse lock acquisition and assert detector flags cycle"
+    ],
+    "technical_decision": "Classify deadlock, atomicity, and order violations separately",
+    "implementation_pattern": "lock-order graph and thread sanitizer integration",
+    "deterministic_test_plan": "force inverse lock acquisition and assert detector flags cycle",
+    "acceptance_criteria": [
+      "Test passes: force inverse lock acquisition and assert detector flags cycle",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (deadlock and races); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "OSTEP-007",
+    "mechanism": "Disk I/O and scheduling",
+    "source_anchor": "36. I/O Devices / 37. Hard Disk Drives",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: high storage latency",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: More threads can worsen disk queue latency",
+      "Target transition: Measure queue depth and I/O service time before tuning scheduling"
+    ],
+    "invariants": [
+      "Observable contract for Disk I/O and scheduling: Measure queue depth and I/O service time before tuning scheduling"
+    ],
+    "failure_paths": [
+      "More threads can worsen disk queue latency",
+      "Exercise: run concurrent sequential/random I/O; compare tail latency at fixed throughput"
+    ],
+    "technical_decision": "Measure queue depth and I/O service time before tuning scheduling",
+    "implementation_pattern": "bounded I/O queue with fsync timing and disk metrics",
+    "deterministic_test_plan": "run concurrent sequential/random I/O; compare tail latency at fixed throughput",
+    "acceptance_criteria": [
+      "Test passes: run concurrent sequential/random I/O; compare tail latency at fixed throughput",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (high storage latency); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "OSTEP-008",
+    "mechanism": "Crash consistency",
+    "source_anchor": "42. FSCK and Journaling",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Single filesystem with atomic rename and documented durability semantics"
+    ],
+    "state_transitions": [
+      "Observed defect: File appears committed but disappears or truncates after crash",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "No partially written target after injected crash points"
+    ],
+    "failure_paths": [
+      "File appears committed but disappears or truncates after crash"
+    ],
+    "technical_decision": "Write temp file, flush and fsync file, atomic rename, fsync containing directory where supported",
+    "implementation_pattern": "write temp -> fsync(temp) -> os.replace(temp,target) -> fsync(parent directory)",
+    "deterministic_test_plan": "Terminate at write, fsync, rename and directory-sync boundaries; restart and check old-or-new complete image",
+    "acceptance_criteria": [
+      "No partially written target after injected crash points",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "Atomic rename alone does not guarantee durable directory entry",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "OSTEP-009",
+    "mechanism": "Distributed systems basics",
+    "source_anchor": "48. Distributed Systems",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: networked processes",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: A shared-memory assumption fails across hosts",
+      "Target transition: Define RPC delivery and failure assumptions before retry policy"
+    ],
+    "invariants": [
+      "Observable contract for Distributed systems basics: Define RPC delivery and failure assumptions before retry policy"
+    ],
+    "failure_paths": [
+      "A shared-memory assumption fails across hosts",
+      "Exercise: drop response after server commit and verify duplicate request safety"
+    ],
+    "technical_decision": "Define RPC delivery and failure assumptions before retry policy",
+    "implementation_pattern": "request ID and explicit timeout/unknown-result contract",
+    "deterministic_test_plan": "drop response after server commit and verify duplicate request safety",
+    "acceptance_criteria": [
+      "Test passes: drop response after server commit and verify duplicate request safety",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (networked processes); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "UDS-001",
+    "mechanism": "Reliable links",
+    "source_anchor": "Reliable links",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: network RPC",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: TCP delivery does not imply application transaction success",
+      "Target transition: Treat connection success as distinct from delivery acknowledgement"
+    ],
+    "invariants": [
+      "Observable contract for Reliable links: Treat connection success as distinct from delivery acknowledgement"
+    ],
+    "failure_paths": [
+      "TCP delivery does not imply application transaction success",
+      "Exercise: drop connection after send; verify retry does not silently lose accepted operation"
+    ],
+    "technical_decision": "Treat connection success as distinct from delivery acknowledgement",
+    "implementation_pattern": "application acknowledgement and persisted sequence ID",
+    "deterministic_test_plan": "drop connection after send; verify retry does not silently lose accepted operation",
+    "acceptance_criteria": [
+      "Test passes: drop connection after send; verify retry does not silently lose accepted operation",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (network RPC); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "UDS-002",
+    "mechanism": "Network partition behavior",
+    "source_anchor": "System models / Failure detection",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: unreachable service",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Retries cannot repair a persistent partition",
+      "Target transition: Choose partition behavior from safety/availability contract"
+    ],
+    "invariants": [
+      "Observable contract for Network partition behavior: Choose partition behavior from safety/availability contract"
+    ],
+    "failure_paths": [
+      "Retries cannot repair a persistent partition",
+      "Exercise: partition service and assert invariant preserved on both sides"
+    ],
+    "technical_decision": "Choose partition behavior from safety/availability contract",
+    "implementation_pattern": "read-only or reject writes when required quorum unavailable",
+    "deterministic_test_plan": "partition service and assert invariant preserved on both sides",
+    "acceptance_criteria": [
+      "Test passes: partition service and assert invariant preserved on both sides",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (unreachable service); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "UDS-003",
+    "mechanism": "API timeouts and retries",
+    "source_anchor": "APIs / Downstream resiliency",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Call has explicit retry safety and deadline"
+    ],
+    "state_transitions": [
+      "Observed defect: Retry storms amplify outage and duplicate non-idempotent operations",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "Retry budget respected; unsafe calls not duplicated"
+    ],
+    "failure_paths": [
+      "Retry storms amplify outage and duplicate non-idempotent operations"
+    ],
+    "technical_decision": "Set total deadline; retry only classified transient errors with exponential backoff and jitter; honor idempotency",
+    "implementation_pattern": "for attempt in range(max_attempts): check_deadline(); call(); bounded_backoff()",
+    "deterministic_test_plan": "Mock 503 and timeout sequences; assert retry cap, total deadline, jitter bounds and zero retries for unsafe POST",
+    "acceptance_criteria": [
+      "Retry budget respected; unsafe calls not duplicated",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "Infinite retries can turn partial failure into cascading overload",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "UDS-004",
+    "mechanism": "Service discovery and load balancing",
+    "source_anchor": "Discovery / Network load balancing",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: dynamic service endpoints",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Round robin does not ensure equal work",
+      "Target transition: Exclude unhealthy endpoints and bound stale discovery records"
+    ],
+    "invariants": [
+      "Observable contract for Service discovery and load balancing: Exclude unhealthy endpoints and bound stale discovery records"
+    ],
+    "failure_paths": [
+      "Round robin does not ensure equal work",
+      "Exercise: remove endpoint while client cache stale; verify bounded failure and recovery"
+    ],
+    "technical_decision": "Exclude unhealthy endpoints and bound stale discovery records",
+    "implementation_pattern": "health-check and TTL-based service registry client",
+    "deterministic_test_plan": "remove endpoint while client cache stale; verify bounded failure and recovery",
+    "acceptance_criteria": [
+      "Test passes: remove endpoint while client cache stale; verify bounded failure and recovery",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (dynamic service endpoints); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "UDS-005",
+    "mechanism": "Replication and consistency",
+    "source_anchor": "Replication",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: multi-node data",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: More replicas can increase complexity without meeting consistency needs",
+      "Target transition: Document and enforce read-your-writes or eventual read contract"
+    ],
+    "invariants": [
+      "Observable contract for Replication and consistency: Document and enforce read-your-writes or eventual read contract"
+    ],
+    "failure_paths": [
+      "More replicas can increase complexity without meeting consistency needs",
+      "Exercise: pause follower and check reads against selected consistency contract"
+    ],
+    "technical_decision": "Document and enforce read-your-writes or eventual read contract",
+    "implementation_pattern": "session affinity or quorum read implementation",
+    "deterministic_test_plan": "pause follower and check reads against selected consistency contract",
+    "acceptance_criteria": [
+      "Test passes: pause follower and check reads against selected consistency contract",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (multi-node data); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "UDS-006",
+    "mechanism": "Partitioning and hot keys",
+    "source_anchor": "Partitioning",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: scaling storage",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Uniform synthetic keys hide hot tenants",
+      "Target transition: Measure skew and change key strategy only with evidence"
+    ],
+    "invariants": [
+      "Observable contract for Partitioning and hot keys: Measure skew and change key strategy only with evidence"
+    ],
+    "failure_paths": [
+      "Uniform synthetic keys hide hot tenants",
+      "Exercise: send Zipf-like traffic; verify distribution and correct lookup after rebalance"
+    ],
+    "technical_decision": "Measure skew and change key strategy only with evidence",
+    "implementation_pattern": "hot-key histogram and virtual-shard routing",
+    "deterministic_test_plan": "send Zipf-like traffic; verify distribution and correct lookup after rebalance",
+    "acceptance_criteria": [
+      "Test passes: send Zipf-like traffic; verify distribution and correct lookup after rebalance",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (scaling storage); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "UDS-007",
+    "mechanism": "Asynchronous messaging",
+    "source_anchor": "Messaging",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: background jobs",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Enqueue acknowledgement is not completion of work",
+      "Target transition: Acknowledge messages only after durable effect and handle duplicates"
+    ],
+    "invariants": [
+      "Observable contract for Asynchronous messaging: Acknowledge messages only after durable effect and handle duplicates"
+    ],
+    "failure_paths": [
+      "Enqueue acknowledgement is not completion of work",
+      "Exercise: crash between database commit and broker ack; redeliver and assert one effect"
+    ],
+    "technical_decision": "Acknowledge messages only after durable effect and handle duplicates",
+    "implementation_pattern": "transactional inbox and consumer offset commit",
+    "deterministic_test_plan": "crash between database commit and broker ack; redeliver and assert one effect",
+    "acceptance_criteria": [
+      "Test passes: crash between database commit and broker ack; redeliver and assert one effect",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (background jobs); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "UDS-008",
+    "mechanism": "Backpressure and load shedding",
+    "source_anchor": "Upstream resiliency / Downstream resiliency",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Service capacity and overload policy defined"
+    ],
+    "state_transitions": [
+      "Observed defect: Arrival rate exceeds service rate and unbounded queue grows",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "Memory bounded and latency/rejection behavior meets specified policy"
+    ],
+    "failure_paths": [
+      "Arrival rate exceeds service rate and unbounded queue grows"
+    ],
+    "technical_decision": "Use bounded queue and explicit reject/shedding or backpressure; expose queue depth and rejection metric",
+    "implementation_pattern": "Queue(maxsize=N); enqueue with timeout; return 429/503 when saturated",
+    "deterministic_test_plan": "Feed faster producer than consumer under deterministic fake clock; assert queue bound and shedding",
+    "acceptance_criteria": [
+      "Memory bounded and latency/rejection behavior meets specified policy",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "Increasing worker count alone can move bottleneck downstream",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "UDS-009",
+    "mechanism": "Observability of distributed calls",
+    "source_anchor": "Monitoring / Observability",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: cross-service failures",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Aggregate metrics alone cannot identify a single slow request",
+      "Target transition: Propagate trace context and correlate retries with one logical request"
+    ],
+    "invariants": [
+      "Observable contract for Observability of distributed calls: Propagate trace context and correlate retries with one logical request"
+    ],
+    "failure_paths": [
+      "Aggregate metrics alone cannot identify a single slow request",
+      "Exercise: inject downstream timeout and verify all spans link to parent request"
+    ],
+    "technical_decision": "Propagate trace context and correlate retries with one logical request",
+    "implementation_pattern": "traceparent propagation plus request ID logs",
+    "deterministic_test_plan": "inject downstream timeout and verify all spans link to parent request",
+    "acceptance_criteria": [
+      "Test passes: inject downstream timeout and verify all spans link to parent request",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (cross-service failures); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DS4-001",
+    "mechanism": "Architectural middleware tradeoffs",
+    "source_anchor": "Architectures",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: service boundary design",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Remote procedure calls are not local function calls",
+      "Target transition: Select middleware boundary by explicit failure and deployment needs"
+    ],
+    "invariants": [
+      "Observable contract for Architectural middleware tradeoffs: Select middleware boundary by explicit failure and deployment needs"
+    ],
+    "failure_paths": [
+      "Remote procedure calls are not local function calls",
+      "Exercise: kill one component and assert other component failure mode is documented"
+    ],
+    "technical_decision": "Select middleware boundary by explicit failure and deployment needs",
+    "implementation_pattern": "contract-tested service boundary with independent deploy",
+    "deterministic_test_plan": "kill one component and assert other component failure mode is documented",
+    "acceptance_criteria": [
+      "Test passes: kill one component and assert other component failure mode is documented",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (service boundary design); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DS4-002",
+    "mechanism": "Process and virtualization isolation",
+    "source_anchor": "Processes / Virtualization",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: multi-process deployment",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Containers do not guarantee fault isolation from shared database",
+      "Target transition: Enforce resource and privilege isolation at process boundary"
+    ],
+    "invariants": [
+      "Observable contract for Process and virtualization isolation: Enforce resource and privilege isolation at process boundary"
+    ],
+    "failure_paths": [
+      "Containers do not guarantee fault isolation from shared database",
+      "Exercise: exceed memory limit and verify only worker terminates"
+    ],
+    "technical_decision": "Enforce resource and privilege isolation at process boundary",
+    "implementation_pattern": "container limits and read-only mount for untrusted worker",
+    "deterministic_test_plan": "exceed memory limit and verify only worker terminates",
+    "acceptance_criteria": [
+      "Test passes: exceed memory limit and verify only worker terminates",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (multi-process deployment); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DS4-003",
+    "mechanism": "Communication semantics",
+    "source_anchor": "Communication / Remote procedure call",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: request reply protocols",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: A retry policy without request identity can duplicate writes",
+      "Target transition: Specify ordering and duplicate semantics per communication channel"
+    ],
+    "invariants": [
+      "Observable contract for Communication semantics: Specify ordering and duplicate semantics per communication channel"
+    ],
+    "failure_paths": [
+      "A retry policy without request identity can duplicate writes",
+      "Exercise: reorder and duplicate messages; assert receiver state invariant"
+    ],
+    "technical_decision": "Specify ordering and duplicate semantics per communication channel",
+    "implementation_pattern": "sequence number, acknowledgement and bounded retry",
+    "deterministic_test_plan": "reorder and duplicate messages; assert receiver state invariant",
+    "acceptance_criteria": [
+      "Test passes: reorder and duplicate messages; assert receiver state invariant",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (request reply protocols); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DS4-004",
+    "mechanism": "Naming and discovery",
+    "source_anchor": "Naming",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: dynamic topology",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: DNS update is not instantaneous everywhere",
+      "Target transition: Separate stable logical identity from transient network address"
+    ],
+    "invariants": [
+      "Observable contract for Naming and discovery: Separate stable logical identity from transient network address"
+    ],
+    "failure_paths": [
+      "DNS update is not instantaneous everywhere",
+      "Exercise: rotate endpoint address and verify client resolves without identity change"
+    ],
+    "technical_decision": "Separate stable logical identity from transient network address",
+    "implementation_pattern": "logical service IDs with TTL resolver",
+    "deterministic_test_plan": "rotate endpoint address and verify client resolves without identity change",
+    "acceptance_criteria": [
+      "Test passes: rotate endpoint address and verify client resolves without identity change",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (dynamic topology); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DS4-005",
+    "mechanism": "Clock ordering",
+    "source_anchor": "Coordination / Logical clocks",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: distributed event ordering",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Sorting by wall-clock timestamp does not ensure causality",
+      "Target transition: Use logical clocks for causality, not wall-clock equality"
+    ],
+    "invariants": [
+      "Observable contract for Clock ordering: Use logical clocks for causality, not wall-clock equality"
+    ],
+    "failure_paths": [
+      "Sorting by wall-clock timestamp does not ensure causality",
+      "Exercise: generate concurrent events and verify happens-before classification"
+    ],
+    "technical_decision": "Use logical clocks for causality, not wall-clock equality",
+    "implementation_pattern": "Lamport/vector timestamp comparison in event log",
+    "deterministic_test_plan": "generate concurrent events and verify happens-before classification",
+    "acceptance_criteria": [
+      "Test passes: generate concurrent events and verify happens-before classification",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (distributed event ordering); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DS4-006",
+    "mechanism": "Consistency models",
+    "source_anchor": "Consistency and replication",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: shared distributed data",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Calling data eventually consistent does not define acceptable staleness",
+      "Target transition: Match consistency guarantees to observable operations"
+    ],
+    "invariants": [
+      "Observable contract for Consistency models: Match consistency guarantees to observable operations"
+    ],
+    "failure_paths": [
+      "Calling data eventually consistent does not define acceptable staleness",
+      "Exercise: generate concurrent histories and detect forbidden stale reads"
+    ],
+    "technical_decision": "Match consistency guarantees to observable operations",
+    "implementation_pattern": "operation history checker for selected consistency model",
+    "deterministic_test_plan": "generate concurrent histories and detect forbidden stale reads",
+    "acceptance_criteria": [
+      "Test passes: generate concurrent histories and detect forbidden stale reads",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (shared distributed data); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DS4-007",
+    "mechanism": "Fault tolerance and reliable client-server",
+    "source_anchor": "Fault tolerance / Reliable client-server communication",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: RPC failures",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Timeout is not proof of rollback",
+      "Target transition: Make failover safe against duplicated requests and stale server state"
+    ],
+    "invariants": [
+      "Observable contract for Fault tolerance and reliable client-server: Make failover safe against duplicated requests and stale server state"
+    ],
+    "failure_paths": [
+      "Timeout is not proof of rollback",
+      "Exercise: crash server after commit, retry on new server, verify one effect"
+    ],
+    "technical_decision": "Make failover safe against duplicated requests and stale server state",
+    "implementation_pattern": "fenced session token and durable request IDs",
+    "deterministic_test_plan": "crash server after commit, retry on new server, verify one effect",
+    "acceptance_criteria": [
+      "Test passes: crash server after commit, retry on new server, verify one effect",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (RPC failures); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "DS4-008",
+    "mechanism": "Security trust boundaries",
+    "source_anchor": "Security / Authentication / Authorization",
+    "source_anchor_status": "toc-title-confirmed",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: distributed identity",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Internal network location does not grant authorization",
+      "Target transition: Authenticate principals and authorize each trust-boundary transition"
+    ],
+    "invariants": [
+      "Observable contract for Security trust boundaries: Authenticate principals and authorize each trust-boundary transition"
+    ],
+    "failure_paths": [
+      "Internal network location does not grant authorization",
+      "Exercise: replay valid token with insufficient scope and assert forbidden action"
+    ],
+    "technical_decision": "Authenticate principals and authorize each trust-boundary transition",
+    "implementation_pattern": "mutual TLS or signed token plus server-side authorization",
+    "deterministic_test_plan": "replay valid token with insufficient scope and assert forbidden action",
+    "acceptance_criteria": [
+      "Test passes: replay valid token with insufficient scope and assert forbidden action",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (distributed identity); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-001",
+    "mechanism": "USE resource method",
+    "source_anchor": "2.5 Methodology",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: resource bottleneck investigation",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: High utilization without saturation may be normal",
+      "Target transition: Investigate saturated or erroring resources before optimizing code"
+    ],
+    "invariants": [
+      "Observable contract for USE resource method: Investigate saturated or erroring resources before optimizing code"
+    ],
+    "failure_paths": [
+      "High utilization without saturation may be normal",
+      "Exercise: apply controlled resource pressure and verify utilization/saturation/error counters"
+    ],
+    "technical_decision": "Investigate saturated or erroring resources before optimizing code",
+    "implementation_pattern": "USE matrix for CPU memory disk network",
+    "deterministic_test_plan": "apply controlled resource pressure and verify utilization/saturation/error counters",
+    "acceptance_criteria": [
+      "Test passes: apply controlled resource pressure and verify utilization/saturation/error counters",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (resource bottleneck investigation); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-002",
+    "mechanism": "RED service method",
+    "source_anchor": "2.5 Methodology / 5.4 Methodology",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: service health diagnosis",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Average latency conceals tail problems",
+      "Target transition: Measure service RED dimensions on same request cohort"
+    ],
+    "invariants": [
+      "Observable contract for RED service method: Measure service RED dimensions on same request cohort"
+    ],
+    "failure_paths": [
+      "Average latency conceals tail problems",
+      "Exercise: inject 1% failures and slow requests; verify rate/errors/P99 change"
+    ],
+    "technical_decision": "Measure service RED dimensions on same request cohort",
+    "implementation_pattern": "request counter error counter duration histogram",
+    "deterministic_test_plan": "inject 1% failures and slow requests; verify rate/errors/P99 change",
+    "acceptance_criteria": [
+      "Test passes: inject 1% failures and slow requests; verify rate/errors/P99 change",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (service health diagnosis); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-003",
+    "mechanism": "Scientific diagnosis cycle",
+    "source_anchor": "2.5 Methodology",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: performance regression",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Changing multiple parameters prevents causal attribution",
+      "Target transition: Change one causal variable per controlled performance experiment"
+    ],
+    "invariants": [
+      "Observable contract for Scientific diagnosis cycle: Change one causal variable per controlled performance experiment"
+    ],
+    "failure_paths": [
+      "Changing multiple parameters prevents causal attribution",
+      "Exercise: repeat A/B/A workload and verify effect tracks intervention"
+    ],
+    "technical_decision": "Change one causal variable per controlled performance experiment",
+    "implementation_pattern": "hypothesis sheet with baseline, intervention and reversal",
+    "deterministic_test_plan": "repeat A/B/A workload and verify effect tracks intervention",
+    "acceptance_criteria": [
+      "Test passes: repeat A/B/A workload and verify effect tracks intervention",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (performance regression); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-004",
+    "mechanism": "Queueing theory",
+    "source_anchor": "2.6 Modeling / 2.7 Capacity Planning",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "System reaches stable state; measurement interval and population consistent"
+    ],
+    "state_transitions": [
+      "Observed defect: Tail latency increases sharply near capacity",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "Evidence includes utilization, queue depth and P95/P99 by load point"
+    ],
+    "failure_paths": [
+      "Tail latency increases sharply near capacity"
+    ],
+    "technical_decision": "Measure arrival rate, service rate, queue depth and concurrency; apply Little’s Law only to stable intervals",
+    "implementation_pattern": "collect arrivals/completions/queue_wait; compute L≈λW per steady window",
+    "deterministic_test_plan": "Generate controlled load sweep and compare observed L, lambda and W under steady state",
+    "acceptance_criteria": [
+      "Evidence includes utilization, queue depth and P95/P99 by load point",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "Little’s Law is not a predictor for unstable, ever-growing queues",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-005",
+    "mechanism": "Amdahl limit",
+    "source_anchor": "2.6 Modeling",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: parallelization proposal",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Doubling workers does not double throughput",
+      "Target transition: Calculate parallel speedup ceiling before adding workers"
+    ],
+    "invariants": [
+      "Observable contract for Amdahl limit: Calculate parallel speedup ceiling before adding workers"
+    ],
+    "failure_paths": [
+      "Doubling workers does not double throughput",
+      "Exercise: run 1 2 4 8 workers and compare to Amdahl bound"
+    ],
+    "technical_decision": "Calculate parallel speedup ceiling before adding workers",
+    "implementation_pattern": "serial fraction estimate and throughput scaling plot",
+    "deterministic_test_plan": "run 1 2 4 8 workers and compare to Amdahl bound",
+    "acceptance_criteria": [
+      "Test passes: run 1 2 4 8 workers and compare to Amdahl bound",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (parallelization proposal); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-006",
+    "mechanism": "Percentiles and multimodality",
+    "source_anchor": "2.8 Statistics",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: latency SLO",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Single average cannot represent tail latency",
+      "Target transition: Report distribution and tail latency instead of mean alone"
+    ],
+    "invariants": [
+      "Observable contract for Percentiles and multimodality: Report distribution and tail latency instead of mean alone"
+    ],
+    "failure_paths": [
+      "Single average cannot represent tail latency",
+      "Exercise: mix fast and slow cohorts; assert mean hides long-tail group"
+    ],
+    "technical_decision": "Report distribution and tail latency instead of mean alone",
+    "implementation_pattern": "HDR histogram or fixed latency buckets with P50/P95/P99",
+    "deterministic_test_plan": "mix fast and slow cohorts; assert mean hides long-tail group",
+    "acceptance_criteria": [
+      "Test passes: mix fast and slow cohorts; assert mean hides long-tail group",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (latency SLO); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-007",
+    "mechanism": "On-CPU vs off-CPU",
+    "source_anchor": "5.4 Methodology",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: slow application",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: CPU flame graph alone misses lock and I/O waits",
+      "Target transition: Distinguish CPU execution time from blocking time"
+    ],
+    "invariants": [
+      "Observable contract for On-CPU vs off-CPU: Distinguish CPU execution time from blocking time"
+    ],
+    "failure_paths": [
+      "CPU flame graph alone misses lock and I/O waits",
+      "Exercise: inject sleep/lock contention and show off-CPU dominates without high CPU"
+    ],
+    "technical_decision": "Distinguish CPU execution time from blocking time",
+    "implementation_pattern": "CPU profile plus off-CPU stack traces",
+    "deterministic_test_plan": "inject sleep/lock contention and show off-CPU dominates without high CPU",
+    "acceptance_criteria": [
+      "Test passes: inject sleep/lock contention and show off-CPU dominates without high CPU",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (slow application); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-008",
+    "mechanism": "CPU run queue saturation",
+    "source_anchor": "6.5 Methodology",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: CPU latency",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: High load average can include non-CPU waits",
+      "Target transition: Identify run-queue wait before raising thread count"
+    ],
+    "invariants": [
+      "Observable contract for CPU run queue saturation: Identify run-queue wait before raising thread count"
+    ],
+    "failure_paths": [
+      "High load average can include non-CPU waits",
+      "Exercise: oversubscribe cores and verify runnable latency rises"
+    ],
+    "technical_decision": "Identify run-queue wait before raising thread count",
+    "implementation_pattern": "scheduler run-queue latency and CPU utilization",
+    "deterministic_test_plan": "oversubscribe cores and verify runnable latency rises",
+    "acceptance_criteria": [
+      "Test passes: oversubscribe cores and verify runnable latency rises",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (CPU latency); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-009",
+    "mechanism": "Memory pressure and working set",
+    "source_anchor": "7.4 Methodology",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: memory-related slowdown",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Large allocated memory is not identical to memory pressure",
+      "Target transition: Measure working set and reclaim before adding RAM"
+    ],
+    "invariants": [
+      "Observable contract for Memory pressure and working set: Measure working set and reclaim before adding RAM"
+    ],
+    "failure_paths": [
+      "Large allocated memory is not identical to memory pressure",
+      "Exercise: run workload larger than memory and verify major faults or reclaim growth"
+    ],
+    "technical_decision": "Measure working set and reclaim before adding RAM",
+    "implementation_pattern": "RSS faults reclaim swap counters",
+    "deterministic_test_plan": "run workload larger than memory and verify major faults or reclaim growth",
+    "acceptance_criteria": [
+      "Test passes: run workload larger than memory and verify major faults or reclaim growth",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (memory-related slowdown); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-010",
+    "mechanism": "File system caching",
+    "source_anchor": "8.5 Methodology",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: I/O benchmarks",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Fast cached reads do not measure physical disk throughput",
+      "Target transition: Account for warm cache effects in file-system benchmarks"
+    ],
+    "invariants": [
+      "Observable contract for File system caching: Account for warm cache effects in file-system benchmarks"
+    ],
+    "failure_paths": [
+      "Fast cached reads do not measure physical disk throughput",
+      "Exercise: repeat reads after cache warming and compare disk I/O bytes"
+    ],
+    "technical_decision": "Account for warm cache effects in file-system benchmarks",
+    "implementation_pattern": "cold/warm read comparison with cache state recorded",
+    "deterministic_test_plan": "repeat reads after cache warming and compare disk I/O bytes",
+    "acceptance_criteria": [
+      "Test passes: repeat reads after cache warming and compare disk I/O bytes",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (I/O benchmarks); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-011",
+    "mechanism": "Disk saturation and latency",
+    "source_anchor": "9.5 Methodology",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: storage bottleneck",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: IOPS without request size is not comparable",
+      "Target transition: Separate storage service time from queueing delay"
+    ],
+    "invariants": [
+      "Observable contract for Disk saturation and latency: Separate storage service time from queueing delay"
+    ],
+    "failure_paths": [
+      "IOPS without request size is not comparable",
+      "Exercise: increase I/O concurrency at fixed size and observe saturation knee"
+    ],
+    "technical_decision": "Separate storage service time from queueing delay",
+    "implementation_pattern": "block device await queue depth utilization",
+    "deterministic_test_plan": "increase I/O concurrency at fixed size and observe saturation knee",
+    "acceptance_criteria": [
+      "Test passes: increase I/O concurrency at fixed size and observe saturation knee",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (storage bottleneck); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-012",
+    "mechanism": "Network retransmission and backlog",
+    "source_anchor": "10.5 Methodology",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: slow network calls",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Ping RTT alone does not explain application latency",
+      "Target transition: Diagnose transport retransmits and accept backlog separately"
+    ],
+    "invariants": [
+      "Observable contract for Network retransmission and backlog: Diagnose transport retransmits and accept backlog separately"
+    ],
+    "failure_paths": [
+      "Ping RTT alone does not explain application latency",
+      "Exercise: inject packet loss and burst connections; verify distinct signatures"
+    ],
+    "technical_decision": "Diagnose transport retransmits and accept backlog separately",
+    "implementation_pattern": "TCP retransmission counters and listen queue metrics",
+    "deterministic_test_plan": "inject packet loss and burst connections; verify distinct signatures",
+    "acceptance_criteria": [
+      "Test passes: inject packet loss and burst connections; verify distinct signatures",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (slow network calls); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-013",
+    "mechanism": "Cloud resource throttling",
+    "source_anchor": "11 Cloud Computing",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: container latency",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Host CPU idle does not rule out container CPU throttling",
+      "Target transition: Detect CPU quota throttling before interpreting CPU usage"
+    ],
+    "invariants": [
+      "Observable contract for Cloud resource throttling: Detect CPU quota throttling before interpreting CPU usage"
+    ],
+    "failure_paths": [
+      "Host CPU idle does not rule out container CPU throttling",
+      "Exercise: run CPU-bound service under quota and compare throttling to latency"
+    ],
+    "technical_decision": "Detect CPU quota throttling before interpreting CPU usage",
+    "implementation_pattern": "cgroup cpu.stat throttled_usec and quota",
+    "deterministic_test_plan": "run CPU-bound service under quota and compare throttling to latency",
+    "acceptance_criteria": [
+      "Test passes: run CPU-bound service under quota and compare throttling to latency",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (container latency); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-014",
+    "mechanism": "Benchmark representativeness",
+    "source_anchor": "12.3 Methodology",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "engineering-specification-reviewed; not source-passage-verified",
+    "preconditions": [
+      "Workload and environment are reproducible"
+    ],
+    "state_transitions": [
+      "Observed defect: Benchmark reports gains that disappear under production traffic",
+      "Expected: rejected, retried, committed or recovered state distinguished explicitly"
+    ],
+    "invariants": [
+      "Report includes raw evidence and variance, not just one percentage"
+    ],
+    "failure_paths": [
+      "Benchmark reports gains that disappear under production traffic"
+    ],
+    "technical_decision": "Control workload mix, concurrency, cache warmup, environment, repetitions and uncertainty; compare baseline and candidate",
+    "implementation_pattern": "record environment fingerprint, load profile, raw latencies, version hash",
+    "deterministic_test_plan": "Run paired A/B on same input distributions; warmup; report median and P95/P99 with raw samples",
+    "acceptance_criteria": [
+      "Report includes raw evidence and variance, not just one percentage",
+      "Run actual test against target repository and attach command, exit status and logs"
+    ],
+    "applicability_boundary": "A single warmed-cache microbenchmark cannot establish end-to-end production improvement",
+    "evidence_required": [
+      "target repository revision",
+      "exact affected code path",
+      "baseline failing test",
+      "post-fix passing test",
+      "regression test",
+      "runtime logs"
+    ],
+    "status": "specification-only; requires target-repository execution",
+    "passage_evidence_status": "unverified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-015",
+    "mechanism": "perf profiling",
+    "source_anchor": "13 perf",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: CPU bottleneck confirmed",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Hot function need not be root cause of wall-clock latency",
+      "Target transition: Profile representative workload before changing hot paths"
+    ],
+    "invariants": [
+      "Observable contract for perf profiling: Profile representative workload before changing hot paths"
+    ],
+    "failure_paths": [
+      "Hot function need not be root cause of wall-clock latency",
+      "Exercise: insert known CPU hot loop and verify profiler ranks it"
+    ],
+    "technical_decision": "Profile representative workload before changing hot paths",
+    "implementation_pattern": "perf record/report or language sampling profiler",
+    "deterministic_test_plan": "insert known CPU hot loop and verify profiler ranks it",
+    "acceptance_criteria": [
+      "Test passes: insert known CPU hot loop and verify profiler ranks it",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (CPU bottleneck confirmed); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  },
+  {
+    "id": "PERF-016",
+    "mechanism": "eBPF tracing",
+    "source_anchor": "14 Ftrace / 15 BPF",
+    "source_anchor_status": "toc-provisional-needs-section-check",
+    "qualification_level": "mechanism-specific-draft; requires source-passage and repository execution",
+    "preconditions": [
+      "Observed task matches: kernel path investigation",
+      "Target repository exposes the relevant state boundary and testable instrumentation"
+    ],
+    "state_transitions": [
+      "Failure condition: Tracing overhead and missing events can distort measurements",
+      "Target transition: Scope eBPF probes and quantify overhead/privilege requirements"
+    ],
+    "invariants": [
+      "Observable contract for eBPF tracing: Scope eBPF probes and quantify overhead/privilege requirements"
+    ],
+    "failure_paths": [
+      "Tracing overhead and missing events can distort measurements",
+      "Exercise: trace syscall latency with/without probe and record overhead and dropped events"
+    ],
+    "technical_decision": "Scope eBPF probes and quantify overhead/privilege requirements",
+    "implementation_pattern": "bounded tracepoints with sampling and event loss counters",
+    "deterministic_test_plan": "trace syscall latency with/without probe and record overhead and dropped events",
+    "acceptance_criteria": [
+      "Test passes: trace syscall latency with/without probe and record overhead and dropped events",
+      "Run against actual repository and capture exit code, command and trace",
+      "Existing tests pass and no unreviewed contract changes"
+    ],
+    "applicability_boundary": "Only use when trigger is evidenced (kernel path investigation); do not infer applicability from component name alone. Validate engine/runtime-specific guarantees.",
+    "evidence_required": [
+      "source commit and file paths",
+      "before-fix failing test output",
+      "after-fix test output",
+      "regression command and exit code",
+      "environment and configuration",
+      "reviewed source passage locator"
+    ],
+    "status": "mechanism-specific specification drafted; source passage and real-repository execution pending",
+    "passage_evidence_status": "term-located-not-claim-verified",
+    "repository_execution_status": "not-executed",
+    "qualified": false
+  }
+]

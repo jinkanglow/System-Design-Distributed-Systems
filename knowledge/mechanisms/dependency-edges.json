@@ -1,0 +1,1451 @@
+[
+  {
+    "from": "DDIA-001",
+    "to": "DBI-007",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-001",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-002",
+    "to": "DDIA-001",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-002",
+    "to": "DBI-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-002",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-003",
+    "to": "DDIA-002",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-003",
+    "to": "DBI-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-003",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-004",
+    "to": "DDIA-003",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-004",
+    "to": "DBI-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-004",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-005",
+    "to": "DDIA-004",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-005",
+    "to": "DBI-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-005",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-006",
+    "to": "DDIA-005",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-006",
+    "to": "DBI-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-006",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-007",
+    "to": "DDIA-006",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-007",
+    "to": "DBI-007",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-007",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-008",
+    "to": "DDIA-007",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-008",
+    "to": "DBI-007",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-008",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-009",
+    "to": "DDIA-008",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-009",
+    "to": "DBI-007",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-009",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-010",
+    "to": "DDIA-009",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-010",
+    "to": "DBI-004",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-010",
+    "to": "OSTEP-008",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-011",
+    "to": "DDIA-010",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-011",
+    "to": "DBI-004",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-011",
+    "to": "OSTEP-008",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-012",
+    "to": "DDIA-011",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-012",
+    "to": "DBI-004",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-012",
+    "to": "OSTEP-008",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-013",
+    "to": "DDIA-012",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-013",
+    "to": "DBI-007",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-013",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-014",
+    "to": "DDIA-013",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-014",
+    "to": "DBI-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-014",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-015",
+    "to": "DDIA-014",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-015",
+    "to": "DBI-007",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-015",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-016",
+    "to": "DDIA-015",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-016",
+    "to": "DBI-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-016",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-017",
+    "to": "DDIA-016",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-017",
+    "to": "DBI-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-017",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-018",
+    "to": "DDIA-017",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DDIA-018",
+    "to": "DBI-007",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DDIA-018",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-001",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-001",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-002",
+    "to": "DBI-001",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-002",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-002",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-003",
+    "to": "DBI-002",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-003",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-003",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-004",
+    "to": "DBI-003",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-004",
+    "to": "OSTEP-008",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-004",
+    "to": "DDIA-010",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-005",
+    "to": "DBI-004",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-005",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-005",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-006",
+    "to": "DBI-005",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-006",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-006",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-007",
+    "to": "DBI-006",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-007",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-007",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-008",
+    "to": "DBI-007",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-008",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-008",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-009",
+    "to": "DBI-008",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-009",
+    "to": "OSTEP-008",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-009",
+    "to": "DDIA-010",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-010",
+    "to": "DBI-009",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-010",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-010",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-011",
+    "to": "DBI-010",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-011",
+    "to": "OSTEP-008",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-011",
+    "to": "DDIA-010",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-012",
+    "to": "DBI-011",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DBI-012",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DBI-012",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-001",
+    "to": "PERF-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-001",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-002",
+    "to": "OSTEP-001",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "OSTEP-002",
+    "to": "PERF-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-002",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-003",
+    "to": "OSTEP-002",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "OSTEP-003",
+    "to": "PERF-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-003",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-004",
+    "to": "OSTEP-003",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "OSTEP-004",
+    "to": "PERF-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-004",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-005",
+    "to": "OSTEP-004",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "OSTEP-005",
+    "to": "PERF-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-005",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-006",
+    "to": "OSTEP-005",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "OSTEP-006",
+    "to": "PERF-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-006",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-007",
+    "to": "OSTEP-006",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "OSTEP-007",
+    "to": "PERF-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-007",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-008",
+    "to": "OSTEP-007",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "OSTEP-008",
+    "to": "DDIA-010",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-009",
+    "to": "OSTEP-008",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "OSTEP-009",
+    "to": "PERF-012",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "OSTEP-009",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-001",
+    "to": "DS4-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-001",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-002",
+    "to": "UDS-001",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "UDS-002",
+    "to": "DS4-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-002",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-003",
+    "to": "UDS-002",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "UDS-003",
+    "to": "DS4-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-003",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-004",
+    "to": "UDS-003",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "UDS-004",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-005",
+    "to": "UDS-004",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "UDS-005",
+    "to": "DS4-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-005",
+    "to": "DDIA-010",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-006",
+    "to": "UDS-005",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "UDS-006",
+    "to": "DS4-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-006",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-007",
+    "to": "UDS-006",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "UDS-007",
+    "to": "DS4-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-007",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-008",
+    "to": "UDS-007",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "UDS-008",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-009",
+    "to": "UDS-008",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "UDS-009",
+    "to": "DS4-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "UDS-009",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-001",
+    "to": "UDS-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-001",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-002",
+    "to": "DS4-001",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DS4-002",
+    "to": "UDS-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-002",
+    "to": "DDIA-010",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-003",
+    "to": "DS4-002",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DS4-003",
+    "to": "UDS-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-003",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-004",
+    "to": "DS4-003",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DS4-004",
+    "to": "UDS-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-004",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-005",
+    "to": "DS4-004",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DS4-005",
+    "to": "UDS-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-005",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-006",
+    "to": "DS4-005",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DS4-006",
+    "to": "UDS-005",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-006",
+    "to": "DDIA-010",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-007",
+    "to": "DS4-006",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DS4-007",
+    "to": "UDS-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-007",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-008",
+    "to": "DS4-007",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "DS4-008",
+    "to": "UDS-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "DS4-008",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-001",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-001",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-002",
+    "to": "PERF-001",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-002",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-002",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-003",
+    "to": "PERF-002",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-003",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-003",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-004",
+    "to": "PERF-003",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-004",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-004",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-005",
+    "to": "PERF-004",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-005",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-005",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-006",
+    "to": "PERF-005",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-006",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-006",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-007",
+    "to": "PERF-006",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-007",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-007",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-008",
+    "to": "PERF-007",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-008",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-008",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-009",
+    "to": "PERF-008",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-009",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-009",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-010",
+    "to": "PERF-009",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-010",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-010",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-011",
+    "to": "PERF-010",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-011",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-011",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-012",
+    "to": "PERF-011",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-012",
+    "to": "OSTEP-009",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-012",
+    "to": "DDIA-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-013",
+    "to": "PERF-012",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-013",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-013",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-014",
+    "to": "PERF-013",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-014",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-014",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-015",
+    "to": "PERF-014",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-015",
+    "to": "OSTEP-001",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-015",
+    "to": "DDIA-002",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-016",
+    "to": "PERF-015",
+    "relation": "same-source-prior-topic",
+    "strength": "heuristic",
+    "reason": "Reading order only; not a required technical prerequisite"
+  },
+  {
+    "from": "PERF-016",
+    "to": "OSTEP-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  },
+  {
+    "from": "PERF-016",
+    "to": "DDIA-003",
+    "relation": "cross-domain-complement",
+    "strength": "heuristic",
+    "reason": "Related engineering concern; validate applicability per repository"
+  }
+]

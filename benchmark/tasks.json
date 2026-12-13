@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "tasks": [
+    {"id":"fixture-idempotency-001","kind":"synthetic_injected_defect","fixture":"fixtures/idempotency","issue":"Repeated requests with the same request_id must not charge twice, including after reopening the database. Different request IDs must remain independent. Keep existing behavior for invalid amounts.","public_test":"test_existing.py","hidden_test":"test_hidden.py","source":"authored_for_benchmark","difficulty":"introductory","limitations":"Synthetic demonstration, not evidence of real-world agent performance"}
+  ]
+}

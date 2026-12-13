@@ -1,0 +1,34 @@
+{
+  "data-correctness": [
+    "DDIA",
+    "DBI",
+    "OSTEP"
+  ],
+  "distributed-failure": [
+    "DDIA",
+    "UDS",
+    "DS4",
+    "DBI"
+  ],
+  "performance": [
+    "PERF",
+    "OSTEP",
+    "DBI"
+  ],
+  "architecture-change": [
+    "DDIA",
+    "DS4",
+    "UDS",
+    "PERF"
+  ],
+  "concurrency": [
+    "OSTEP",
+    "DDIA",
+    "DBI"
+  ],
+  "storage": [
+    "DBI",
+    "DDIA",
+    "OSTEP"
+  ]
+}

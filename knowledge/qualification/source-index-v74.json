@@ -1,0 +1,1180 @@
+[
+  {
+    "mechanism_id": "DDIA-001",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "1. Reliable, Scalable, and Maintainable Applications",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-002",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "1. Reliable, Scalable, and Maintainable Applications",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-003",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "2. Data Models and Query Languages",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-004",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "3. Storage and Retrieval",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-005",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "3. Storage and Retrieval",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-006",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "4. Encoding and Evolution",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-007",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "5. Replication",
+    "matches": [
+      {
+        "locator": "OEBPS/ch05.html",
+        "matched_phrase": "replication lag",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/ix01.html",
+        "matched_phrase": "replication lag",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/ch09.html",
+        "matched_phrase": "replication lag",
+        "locator_type": "epub-member"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-008",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "5. Replication",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-009",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "6. Partitioning",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-010",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "7. Transactions",
+    "matches": [
+      {
+        "locator": "OEBPS/ix01.html",
+        "matched_phrase": "lost update",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/ch09.html",
+        "matched_phrase": "lost update",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/toc01.html",
+        "matched_phrase": "lost update",
+        "locator_type": "epub-member"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-011",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "7. Transactions",
+    "matches": [
+      {
+        "locator": "OEBPS/ix01.html",
+        "matched_phrase": "write skew",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/ch09.html",
+        "matched_phrase": "write skew",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/toc01.html",
+        "matched_phrase": "write skew",
+        "locator_type": "epub-member"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-012",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "7. Transactions",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-013",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "8. The Trouble with Distributed Systems",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-014",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "9. Consistency and Consensus",
+    "matches": [
+      {
+        "locator": "OEBPS/ch05.html",
+        "matched_phrase": "linearizability",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/ix01.html",
+        "matched_phrase": "linearizability",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/ch09.html",
+        "matched_phrase": "linearizability",
+        "locator_type": "epub-member"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-015",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "9. Consistency and Consensus",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-016",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "10. Batch Processing",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-017",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "11. Stream Processing",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DDIA-018",
+    "book_code": "DDIA",
+    "source_filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "source_sha256": "6ddc5b01974a0deae6a2cac5936b27474ae915935a108796953d64243484c5fd",
+    "chapter_hint_unverified": "11. Stream Processing",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-001",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "2. B-Tree Basics / 4. Implementing B-Trees",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-002",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "3. File Formats",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-003",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "5. Transaction Processing and Recovery",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-004",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "5. Transaction Processing and Recovery",
+    "matches": [
+      {
+        "locator": "OEBPS/app01.html",
+        "matched_phrase": "write ahead logging",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/afterword02.html",
+        "matched_phrase": "write ahead logging",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/ch05.html",
+        "matched_phrase": "write ahead logging",
+        "locator_type": "epub-member"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-005",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "5. Transaction Processing and Recovery",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-006",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "7. Log-Structured Storage",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-007",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "Failure Detection (distributed systems part)",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-008",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "Leader Election (distributed systems part)",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-009",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "Replication (distributed systems part)",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-010",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "Anti-Entropy and Dissemination (distributed systems part)",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-011",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "Distributed Transactions (distributed systems part)",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DBI-012",
+    "book_code": "DBI",
+    "source_filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "source_sha256": "3b82db528e672712bc9f492b7867922d28e3b5f9e7bab3f11b9b349a24dfaadf",
+    "chapter_hint_unverified": "Consensus (distributed systems part)",
+    "matches": [
+      {
+        "locator": "OEBPS/app01.html",
+        "matched_phrase": "replicated state machine",
+        "locator_type": "epub-member"
+      },
+      {
+        "locator": "OEBPS/ch14.html",
+        "matched_phrase": "replicated state machine",
+        "locator_type": "epub-member"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "OSTEP-001",
+    "book_code": "OSTEP",
+    "source_filename": "Operating systems _ three easy pieces -- Remzi H_ Arpaci-Dusseau; Andrea C Arpaci-Dusseau -- Paperback, 2018 -- Createspace Independent Publishing.pdf",
+    "source_sha256": "7996b1c5384cd4e6cfacc4b94bb09f00a89b889f5e860058187fd3de10539a7f",
+    "chapter_hint_unverified": "7. CPU Scheduling",
+    "matches": [
+      {
+        "locator": "pdf-page-13",
+        "matched_phrase": "cpu virtualization",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-81",
+        "matched_phrase": "cpu virtualization",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-82",
+        "matched_phrase": "cpu virtualization",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "OSTEP-002",
+    "book_code": "OSTEP",
+    "source_filename": "Operating systems _ three easy pieces -- Remzi H_ Arpaci-Dusseau; Andrea C Arpaci-Dusseau -- Paperback, 2018 -- Createspace Independent Publishing.pdf",
+    "source_sha256": "7996b1c5384cd4e6cfacc4b94bb09f00a89b889f5e860058187fd3de10539a7f",
+    "chapter_hint_unverified": "19. Translation Lookaside Buffers",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "OSTEP-003",
+    "book_code": "OSTEP",
+    "source_filename": "Operating systems _ three easy pieces -- Remzi H_ Arpaci-Dusseau; Andrea C Arpaci-Dusseau -- Paperback, 2018 -- Createspace Independent Publishing.pdf",
+    "source_sha256": "7996b1c5384cd4e6cfacc4b94bb09f00a89b889f5e860058187fd3de10539a7f",
+    "chapter_hint_unverified": "26. Concurrency and Threads",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "OSTEP-004",
+    "book_code": "OSTEP",
+    "source_filename": "Operating systems _ three easy pieces -- Remzi H_ Arpaci-Dusseau; Andrea C Arpaci-Dusseau -- Paperback, 2018 -- Createspace Independent Publishing.pdf",
+    "source_sha256": "7996b1c5384cd4e6cfacc4b94bb09f00a89b889f5e860058187fd3de10539a7f",
+    "chapter_hint_unverified": "28. Locks",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "OSTEP-005",
+    "book_code": "OSTEP",
+    "source_filename": "Operating systems _ three easy pieces -- Remzi H_ Arpaci-Dusseau; Andrea C Arpaci-Dusseau -- Paperback, 2018 -- Createspace Independent Publishing.pdf",
+    "source_sha256": "7996b1c5384cd4e6cfacc4b94bb09f00a89b889f5e860058187fd3de10539a7f",
+    "chapter_hint_unverified": "30. Condition Variables",
+    "matches": [
+      {
+        "locator": "pdf-page-16",
+        "matched_phrase": "condition variables",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-17",
+        "matched_phrase": "condition variables",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-313",
+        "matched_phrase": "condition variables",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "OSTEP-006",
+    "book_code": "OSTEP",
+    "source_filename": "Operating systems _ three easy pieces -- Remzi H_ Arpaci-Dusseau; Andrea C Arpaci-Dusseau -- Paperback, 2018 -- Createspace Independent Publishing.pdf",
+    "source_sha256": "7996b1c5384cd4e6cfacc4b94bb09f00a89b889f5e860058187fd3de10539a7f",
+    "chapter_hint_unverified": "32. Concurrency Bugs",
+    "matches": [
+      {
+        "locator": "pdf-page-352",
+        "matched_phrase": "concurrency bugs",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-358",
+        "matched_phrase": "concurrency bugs",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-395",
+        "matched_phrase": "concurrency bugs",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "OSTEP-007",
+    "book_code": "OSTEP",
+    "source_filename": "Operating systems _ three easy pieces -- Remzi H_ Arpaci-Dusseau; Andrea C Arpaci-Dusseau -- Paperback, 2018 -- Createspace Independent Publishing.pdf",
+    "source_sha256": "7996b1c5384cd4e6cfacc4b94bb09f00a89b889f5e860058187fd3de10539a7f",
+    "chapter_hint_unverified": "36. I/O Devices / 37. Hard Disk Drives",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "OSTEP-008",
+    "book_code": "OSTEP",
+    "source_filename": "Operating systems _ three easy pieces -- Remzi H_ Arpaci-Dusseau; Andrea C Arpaci-Dusseau -- Paperback, 2018 -- Createspace Independent Publishing.pdf",
+    "source_sha256": "7996b1c5384cd4e6cfacc4b94bb09f00a89b889f5e860058187fd3de10539a7f",
+    "chapter_hint_unverified": "42. FSCK and Journaling",
+    "matches": [
+      {
+        "locator": "pdf-page-20",
+        "matched_phrase": "crash consistency",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-440",
+        "matched_phrase": "crash consistency",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-499",
+        "matched_phrase": "crash consistency",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "OSTEP-009",
+    "book_code": "OSTEP",
+    "source_filename": "Operating systems _ three easy pieces -- Remzi H_ Arpaci-Dusseau; Andrea C Arpaci-Dusseau -- Paperback, 2018 -- Createspace Independent Publishing.pdf",
+    "source_sha256": "7996b1c5384cd4e6cfacc4b94bb09f00a89b889f5e860058187fd3de10539a7f",
+    "chapter_hint_unverified": "48. Distributed Systems",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "UDS-001",
+    "book_code": "UDS",
+    "source_filename": "Understanding Distributed Systems - 2nd Edition -- Roberto Vitillo -- Second edition, Version 2_0_0, Erscheinungsort nicht -- Roberto Vitillo -- isbn13 9781838430214 -- 6bf4a626644407a7f2719b23a57d665c -- Anna’s Ar.pdf",
+    "source_sha256": "fb8053c1cd063710ac6843e6d94b5ac9083f7cf4dfc61bc226a0e0cb149f382f",
+    "chapter_hint_unverified": "Reliable links",
+    "matches": [
+      {
+        "locator": "pdf-page-5",
+        "matched_phrase": "reliable links",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-35",
+        "matched_phrase": "reliable links",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-36",
+        "matched_phrase": "reliable links",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "UDS-002",
+    "book_code": "UDS",
+    "source_filename": "Understanding Distributed Systems - 2nd Edition -- Roberto Vitillo -- Second edition, Version 2_0_0, Erscheinungsort nicht -- Roberto Vitillo -- isbn13 9781838430214 -- 6bf4a626644407a7f2719b23a57d665c -- Anna’s Ar.pdf",
+    "source_sha256": "fb8053c1cd063710ac6843e6d94b5ac9083f7cf4dfc61bc226a0e0cb149f382f",
+    "chapter_hint_unverified": "System models / Failure detection",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "UDS-003",
+    "book_code": "UDS",
+    "source_filename": "Understanding Distributed Systems - 2nd Edition -- Roberto Vitillo -- Second edition, Version 2_0_0, Erscheinungsort nicht -- Roberto Vitillo -- isbn13 9781838430214 -- 6bf4a626644407a7f2719b23a57d665c -- Anna’s Ar.pdf",
+    "source_sha256": "fb8053c1cd063710ac6843e6d94b5ac9083f7cf4dfc61bc226a0e0cb149f382f",
+    "chapter_hint_unverified": "APIs / Downstream resiliency",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "UDS-004",
+    "book_code": "UDS",
+    "source_filename": "Understanding Distributed Systems - 2nd Edition -- Roberto Vitillo -- Second edition, Version 2_0_0, Erscheinungsort nicht -- Roberto Vitillo -- isbn13 9781838430214 -- 6bf4a626644407a7f2719b23a57d665c -- Anna’s Ar.pdf",
+    "source_sha256": "fb8053c1cd063710ac6843e6d94b5ac9083f7cf4dfc61bc226a0e0cb149f382f",
+    "chapter_hint_unverified": "Discovery / Network load balancing",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "UDS-005",
+    "book_code": "UDS",
+    "source_filename": "Understanding Distributed Systems - 2nd Edition -- Roberto Vitillo -- Second edition, Version 2_0_0, Erscheinungsort nicht -- Roberto Vitillo -- isbn13 9781838430214 -- 6bf4a626644407a7f2719b23a57d665c -- Anna’s Ar.pdf",
+    "source_sha256": "fb8053c1cd063710ac6843e6d94b5ac9083f7cf4dfc61bc226a0e0cb149f382f",
+    "chapter_hint_unverified": "Replication",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "UDS-006",
+    "book_code": "UDS",
+    "source_filename": "Understanding Distributed Systems - 2nd Edition -- Roberto Vitillo -- Second edition, Version 2_0_0, Erscheinungsort nicht -- Roberto Vitillo -- isbn13 9781838430214 -- 6bf4a626644407a7f2719b23a57d665c -- Anna’s Ar.pdf",
+    "source_sha256": "fb8053c1cd063710ac6843e6d94b5ac9083f7cf4dfc61bc226a0e0cb149f382f",
+    "chapter_hint_unverified": "Partitioning",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "UDS-007",
+    "book_code": "UDS",
+    "source_filename": "Understanding Distributed Systems - 2nd Edition -- Roberto Vitillo -- Second edition, Version 2_0_0, Erscheinungsort nicht -- Roberto Vitillo -- isbn13 9781838430214 -- 6bf4a626644407a7f2719b23a57d665c -- Anna’s Ar.pdf",
+    "source_sha256": "fb8053c1cd063710ac6843e6d94b5ac9083f7cf4dfc61bc226a0e0cb149f382f",
+    "chapter_hint_unverified": "Messaging",
+    "matches": [
+      {
+        "locator": "pdf-page-161",
+        "matched_phrase": "asynchronous messaging",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "UDS-008",
+    "book_code": "UDS",
+    "source_filename": "Understanding Distributed Systems - 2nd Edition -- Roberto Vitillo -- Second edition, Version 2_0_0, Erscheinungsort nicht -- Roberto Vitillo -- isbn13 9781838430214 -- 6bf4a626644407a7f2719b23a57d665c -- Anna’s Ar.pdf",
+    "source_sha256": "fb8053c1cd063710ac6843e6d94b5ac9083f7cf4dfc61bc226a0e0cb149f382f",
+    "chapter_hint_unverified": "Upstream resiliency / Downstream resiliency",
+    "matches": [
+      {
+        "locator": "pdf-page-61",
+        "matched_phrase": "overload",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-177",
+        "matched_phrase": "overload",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-189",
+        "matched_phrase": "overload",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "UDS-009",
+    "book_code": "UDS",
+    "source_filename": "Understanding Distributed Systems - 2nd Edition -- Roberto Vitillo -- Second edition, Version 2_0_0, Erscheinungsort nicht -- Roberto Vitillo -- isbn13 9781838430214 -- 6bf4a626644407a7f2719b23a57d665c -- Anna’s Ar.pdf",
+    "source_sha256": "fb8053c1cd063710ac6843e6d94b5ac9083f7cf4dfc61bc226a0e0cb149f382f",
+    "chapter_hint_unverified": "Monitoring / Observability",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DS4-001",
+    "book_code": "DS4",
+    "source_filename": "Distributed Systems (4th Edition) (Maarten van Steen, Andrew S. Tanenbaum).pdf",
+    "source_sha256": "67fea30cb20f9fe45fb5efa6b5fb5751d1d87a203ed9498b68042194aa697cd1",
+    "chapter_hint_unverified": "Architectures",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DS4-002",
+    "book_code": "DS4",
+    "source_filename": "Distributed Systems (4th Edition) (Maarten van Steen, Andrew S. Tanenbaum).pdf",
+    "source_sha256": "67fea30cb20f9fe45fb5efa6b5fb5751d1d87a203ed9498b68042194aa697cd1",
+    "chapter_hint_unverified": "Processes / Virtualization",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DS4-003",
+    "book_code": "DS4",
+    "source_filename": "Distributed Systems (4th Edition) (Maarten van Steen, Andrew S. Tanenbaum).pdf",
+    "source_sha256": "67fea30cb20f9fe45fb5efa6b5fb5751d1d87a203ed9498b68042194aa697cd1",
+    "chapter_hint_unverified": "Communication / Remote procedure call",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DS4-004",
+    "book_code": "DS4",
+    "source_filename": "Distributed Systems (4th Edition) (Maarten van Steen, Andrew S. Tanenbaum).pdf",
+    "source_sha256": "67fea30cb20f9fe45fb5efa6b5fb5751d1d87a203ed9498b68042194aa697cd1",
+    "chapter_hint_unverified": "Naming",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DS4-005",
+    "book_code": "DS4",
+    "source_filename": "Distributed Systems (4th Edition) (Maarten van Steen, Andrew S. Tanenbaum).pdf",
+    "source_sha256": "67fea30cb20f9fe45fb5efa6b5fb5751d1d87a203ed9498b68042194aa697cd1",
+    "chapter_hint_unverified": "Coordination / Logical clocks",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DS4-006",
+    "book_code": "DS4",
+    "source_filename": "Distributed Systems (4th Edition) (Maarten van Steen, Andrew S. Tanenbaum).pdf",
+    "source_sha256": "67fea30cb20f9fe45fb5efa6b5fb5751d1d87a203ed9498b68042194aa697cd1",
+    "chapter_hint_unverified": "Consistency and replication",
+    "matches": [
+      {
+        "locator": "pdf-page-12",
+        "matched_phrase": "consistency models",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-50",
+        "matched_phrase": "consistency models",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-408",
+        "matched_phrase": "consistency models",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DS4-007",
+    "book_code": "DS4",
+    "source_filename": "Distributed Systems (4th Edition) (Maarten van Steen, Andrew S. Tanenbaum).pdf",
+    "source_sha256": "67fea30cb20f9fe45fb5efa6b5fb5751d1d87a203ed9498b68042194aa697cd1",
+    "chapter_hint_unverified": "Fault tolerance / Reliable client-server communication",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "DS4-008",
+    "book_code": "DS4",
+    "source_filename": "Distributed Systems (4th Edition) (Maarten van Steen, Andrew S. Tanenbaum).pdf",
+    "source_sha256": "67fea30cb20f9fe45fb5efa6b5fb5751d1d87a203ed9498b68042194aa697cd1",
+    "chapter_hint_unverified": "Security / Authentication / Authorization",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-001",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "2.5 Methodology",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-002",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "2.5 Methodology / 5.4 Methodology",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-003",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "2.5 Methodology",
+    "matches": [
+      {
+        "locator": "pdf-page-166",
+        "matched_phrase": "performance regression",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-681",
+        "matched_phrase": "performance regression",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-004",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "2.6 Modeling / 2.7 Capacity Planning",
+    "matches": [
+      {
+        "locator": "pdf-page-12",
+        "matched_phrase": "queueing theory",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-60",
+        "matched_phrase": "queueing theory",
+        "locator_type": "pdf-page"
+      },
+      {
+        "locator": "pdf-page-63",
+        "matched_phrase": "queueing theory",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-005",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "2.6 Modeling",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-006",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "2.8 Statistics",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-007",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "5.4 Methodology",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-008",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "6.5 Methodology",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-009",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "7.4 Methodology",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-010",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "8.5 Methodology",
+    "matches": [
+      {
+        "locator": "pdf-page-408",
+        "matched_phrase": "file system caching",
+        "locator_type": "pdf-page"
+      }
+    ],
+    "status": "lexical-anchor-only",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-011",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "9.5 Methodology",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-012",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "10.5 Methodology",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-013",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "11 Cloud Computing",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-014",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "12.3 Methodology",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-015",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "13 perf",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  },
+  {
+    "mechanism_id": "PERF-016",
+    "book_code": "PERF",
+    "source_filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "source_sha256": "18bc406ccb9c71ac3fedb016df8b0c85ccf55d7d86f724c3abb3ddb05a823e17",
+    "chapter_hint_unverified": "14 Ftrace / 15 BPF",
+    "matches": [],
+    "status": "no-exact-phrase-match",
+    "claim_verified": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "review_note": null
+  }
+]

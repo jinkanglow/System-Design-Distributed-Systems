@@ -1,0 +1,1 @@
+{"experiment_id":"FILL_ME","model":"FILL_ME","model_version":"FILL_ME","agent_cli":"FILL_ME","agent_cli_version":"FILL_ME","tool_permissions":"FILL_ME","max_tokens":null,"timeout_seconds":300,"temperature":null,"container_image_digest":"FILL_ME","network_access":"restricted","task_commit":"FILL_ME","independent_repetitions":3,"reviewer_blinded":true,"status":"NOT_RUN"}

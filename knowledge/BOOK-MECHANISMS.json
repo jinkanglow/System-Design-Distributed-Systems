@@ -1,0 +1,38 @@
+[
+  {
+    "book": "Designing Data-Intensive Applications",
+    "mechanisms": "transaction isolation, replication, partitions, stream processing",
+    "engineering_chain": "transaction invariant -> failure model -> implementation -> concurrency tests",
+    "availability": "uploaded/current or prior conversation; detailed full-text verification not completed for all"
+  },
+  {
+    "book": "Database Internals",
+    "mechanisms": "WAL, indexes, MVCC, LSM vs B-tree",
+    "engineering_chain": "read/write workload -> storage structure -> crash test",
+    "availability": "uploaded/current or prior conversation; detailed full-text verification not completed for all"
+  },
+  {
+    "book": "Operating Systems: Three Easy Pieces",
+    "mechanisms": "concurrency, scheduling, virtual memory, persistence",
+    "engineering_chain": "resource model -> contention mechanism -> instrument -> test",
+    "availability": "uploaded/current or prior conversation; detailed full-text verification not completed for all"
+  },
+  {
+    "book": "Understanding Distributed Systems",
+    "mechanisms": "RPC uncertainty, retries, coordination, timeouts",
+    "engineering_chain": "network failure -> ambiguous outcome -> idempotency/reconciliation",
+    "availability": "uploaded/current or prior conversation; detailed full-text verification not completed for all"
+  },
+  {
+    "book": "Distributed Systems (van Steen & Tanenbaum)",
+    "mechanisms": "communication failure, replication, coordination",
+    "engineering_chain": "failure assumptions -> protocol safety/liveness -> tests",
+    "availability": "uploaded/current or prior conversation; detailed full-text verification not completed for all"
+  },
+  {
+    "book": "Systems Performance (Brendan Gregg, 2nd ed.)",
+    "mechanisms": "USE, RED, scientific method, latency analysis, profiling, benchmarking",
+    "engineering_chain": "symptom -> hypotheses -> instrumentation -> data -> causal diagnosis -> benchmark",
+    "availability": "uploaded/current or prior conversation; detailed full-text verification not completed for all"
+  }
+]

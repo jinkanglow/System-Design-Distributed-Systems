@@ -1,0 +1,38 @@
+{
+  "OSTEP": {
+    "title": "Operating Systems: Three Easy Pieces",
+    "filename": "Operating systems _ three easy pieces -- Remzi H_ Arpaci-Dusseau; Andrea C Arpaci-Dusseau -- Paperback, 2018 -- Createspace Independent Publishing.pdf",
+    "scope": "local supplied source; copyrighted book not redistributed",
+    "chapter_anchor_quality": "provisional"
+  },
+  "UDS": {
+    "title": "Understanding Distributed Systems, 2nd Edition",
+    "filename": "Understanding Distributed Systems - 2nd Edition -- Roberto Vitillo -- Second edition, Version 2_0_0, Erscheinungsort nicht -- Roberto Vitillo -- isbn13 9781838430214 -- 6bf4a626644407a7f2719b23a57d665c -- Anna’s Ar.pdf",
+    "scope": "local supplied source; copyrighted book not redistributed",
+    "chapter_anchor_quality": "provisional"
+  },
+  "DS4": {
+    "title": "Distributed Systems, 4th Edition",
+    "filename": "Distributed Systems (4th Edition) (Maarten van Steen, Andrew S. Tanenbaum).pdf",
+    "scope": "local supplied source; copyrighted book not redistributed",
+    "chapter_anchor_quality": "provisional"
+  },
+  "PERF": {
+    "title": "Systems Performance, 2nd Edition",
+    "filename": "Systems performance _ enterprise and the cloud -- Brendan Gregg -- Addison-Wesley Professional Computing series, 2, 2020 -- Addison-Wesley -- isbn13 9780136820154 -- 2ce3f264a69f7a2e59be05e579ac0986 -- Anna’s Archi.pdf",
+    "scope": "local supplied source; copyrighted book not redistributed",
+    "chapter_anchor_quality": "confirmed"
+  },
+  "DDIA": {
+    "title": "Designing Data-Intensive Applications",
+    "filename": "Designing Data-Intensive Applications _ The Big Ideas Behind -- Kleppmann, Martin -- First edition, second printing, 2018;2017 -- O'Reilly Media.epub",
+    "scope": "local supplied source; copyrighted book not redistributed",
+    "chapter_anchor_quality": "confirmed"
+  },
+  "DBI": {
+    "title": "Database Internals",
+    "filename": "Database Internals, a Deep-Dive into How Distributed Data -- Alex PETROV -- 2019 -- O'Reilly Media -- f595e2992070d924dbc4004ccca59df1 -- Anna’s Archive.epub",
+    "scope": "local supplied source; copyrighted book not redistributed",
+    "chapter_anchor_quality": "confirmed"
+  }
+}

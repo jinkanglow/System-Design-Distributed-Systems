@@ -1,0 +1,650 @@
+[
+  {
+    "mechanism_id": "DDIA-001",
+    "source_code": "DDIA",
+    "source_anchor": "1. Reliable, Scalable, and Maintainable Applications",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-002",
+    "source_code": "DDIA",
+    "source_anchor": "1. Reliable, Scalable, and Maintainable Applications",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-003",
+    "source_code": "DDIA",
+    "source_anchor": "2. Data Models and Query Languages",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-004",
+    "source_code": "DDIA",
+    "source_anchor": "3. Storage and Retrieval",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-005",
+    "source_code": "DDIA",
+    "source_anchor": "3. Storage and Retrieval",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-006",
+    "source_code": "DDIA",
+    "source_anchor": "4. Encoding and Evolution",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-007",
+    "source_code": "DDIA",
+    "source_anchor": "5. Replication",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-008",
+    "source_code": "DDIA",
+    "source_anchor": "5. Replication",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-009",
+    "source_code": "DDIA",
+    "source_anchor": "6. Partitioning",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-010",
+    "source_code": "DDIA",
+    "source_anchor": "7. Transactions",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-011",
+    "source_code": "DDIA",
+    "source_anchor": "7. Transactions",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-012",
+    "source_code": "DDIA",
+    "source_anchor": "7. Transactions",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-013",
+    "source_code": "DDIA",
+    "source_anchor": "8. The Trouble with Distributed Systems",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-014",
+    "source_code": "DDIA",
+    "source_anchor": "9. Consistency and Consensus",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-015",
+    "source_code": "DDIA",
+    "source_anchor": "9. Consistency and Consensus",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-016",
+    "source_code": "DDIA",
+    "source_anchor": "10. Batch Processing",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-017",
+    "source_code": "DDIA",
+    "source_anchor": "11. Stream Processing",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DDIA-018",
+    "source_code": "DDIA",
+    "source_anchor": "11. Stream Processing",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-001",
+    "source_code": "DBI",
+    "source_anchor": "2. B-Tree Basics / 4. Implementing B-Trees",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-002",
+    "source_code": "DBI",
+    "source_anchor": "3. File Formats",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-003",
+    "source_code": "DBI",
+    "source_anchor": "5. Transaction Processing and Recovery",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-004",
+    "source_code": "DBI",
+    "source_anchor": "5. Transaction Processing and Recovery",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-005",
+    "source_code": "DBI",
+    "source_anchor": "5. Transaction Processing and Recovery",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-006",
+    "source_code": "DBI",
+    "source_anchor": "7. Log-Structured Storage",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-007",
+    "source_code": "DBI",
+    "source_anchor": "Failure Detection (distributed systems part)",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-008",
+    "source_code": "DBI",
+    "source_anchor": "Leader Election (distributed systems part)",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-009",
+    "source_code": "DBI",
+    "source_anchor": "Replication (distributed systems part)",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-010",
+    "source_code": "DBI",
+    "source_anchor": "Anti-Entropy and Dissemination (distributed systems part)",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-011",
+    "source_code": "DBI",
+    "source_anchor": "Distributed Transactions (distributed systems part)",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DBI-012",
+    "source_code": "DBI",
+    "source_anchor": "Consensus (distributed systems part)",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "OSTEP-001",
+    "source_code": "OSTEP",
+    "source_anchor": "7. CPU Scheduling",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "OSTEP-002",
+    "source_code": "OSTEP",
+    "source_anchor": "19. Translation Lookaside Buffers",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "OSTEP-003",
+    "source_code": "OSTEP",
+    "source_anchor": "26. Concurrency and Threads",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "OSTEP-004",
+    "source_code": "OSTEP",
+    "source_anchor": "28. Locks",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "OSTEP-005",
+    "source_code": "OSTEP",
+    "source_anchor": "30. Condition Variables",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "OSTEP-006",
+    "source_code": "OSTEP",
+    "source_anchor": "32. Concurrency Bugs",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "OSTEP-007",
+    "source_code": "OSTEP",
+    "source_anchor": "36. I/O Devices / 37. Hard Disk Drives",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "OSTEP-008",
+    "source_code": "OSTEP",
+    "source_anchor": "42. FSCK and Journaling",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "OSTEP-009",
+    "source_code": "OSTEP",
+    "source_anchor": "48. Distributed Systems",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "UDS-001",
+    "source_code": "UDS",
+    "source_anchor": "Reliable links",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "UDS-002",
+    "source_code": "UDS",
+    "source_anchor": "System models / Failure detection",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "UDS-003",
+    "source_code": "UDS",
+    "source_anchor": "APIs / Downstream resiliency",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "UDS-004",
+    "source_code": "UDS",
+    "source_anchor": "Discovery / Network load balancing",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "UDS-005",
+    "source_code": "UDS",
+    "source_anchor": "Replication",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "UDS-006",
+    "source_code": "UDS",
+    "source_anchor": "Partitioning",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "UDS-007",
+    "source_code": "UDS",
+    "source_anchor": "Messaging",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "UDS-008",
+    "source_code": "UDS",
+    "source_anchor": "Upstream resiliency / Downstream resiliency",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "UDS-009",
+    "source_code": "UDS",
+    "source_anchor": "Monitoring / Observability",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DS4-001",
+    "source_code": "DS4",
+    "source_anchor": "Architectures",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DS4-002",
+    "source_code": "DS4",
+    "source_anchor": "Processes / Virtualization",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DS4-003",
+    "source_code": "DS4",
+    "source_anchor": "Communication / Remote procedure call",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DS4-004",
+    "source_code": "DS4",
+    "source_anchor": "Naming",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DS4-005",
+    "source_code": "DS4",
+    "source_anchor": "Coordination / Logical clocks",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DS4-006",
+    "source_code": "DS4",
+    "source_anchor": "Consistency and replication",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DS4-007",
+    "source_code": "DS4",
+    "source_anchor": "Fault tolerance / Reliable client-server communication",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "DS4-008",
+    "source_code": "DS4",
+    "source_anchor": "Security / Authentication / Authorization",
+    "anchor_status": "toc-title-confirmed",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-001",
+    "source_code": "PERF",
+    "source_anchor": "2.5 Methodology",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-002",
+    "source_code": "PERF",
+    "source_anchor": "2.5 Methodology / 5.4 Methodology",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-003",
+    "source_code": "PERF",
+    "source_anchor": "2.5 Methodology",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-004",
+    "source_code": "PERF",
+    "source_anchor": "2.6 Modeling / 2.7 Capacity Planning",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-005",
+    "source_code": "PERF",
+    "source_anchor": "2.6 Modeling",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-006",
+    "source_code": "PERF",
+    "source_anchor": "2.8 Statistics",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-007",
+    "source_code": "PERF",
+    "source_anchor": "5.4 Methodology",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-008",
+    "source_code": "PERF",
+    "source_anchor": "6.5 Methodology",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-009",
+    "source_code": "PERF",
+    "source_anchor": "7.4 Methodology",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-010",
+    "source_code": "PERF",
+    "source_anchor": "8.5 Methodology",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-011",
+    "source_code": "PERF",
+    "source_anchor": "9.5 Methodology",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-012",
+    "source_code": "PERF",
+    "source_anchor": "10.5 Methodology",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-013",
+    "source_code": "PERF",
+    "source_anchor": "11 Cloud Computing",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-014",
+    "source_code": "PERF",
+    "source_anchor": "12.3 Methodology",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-015",
+    "source_code": "PERF",
+    "source_anchor": "13 perf",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  },
+  {
+    "mechanism_id": "PERF-016",
+    "source_code": "PERF",
+    "source_anchor": "14 Ftrace / 15 BPF",
+    "anchor_status": "toc-provisional-needs-section-check",
+    "page_number": null,
+    "verification_scope": "TOC matching only; not full passage validation",
+    "quote": null
+  }
+]

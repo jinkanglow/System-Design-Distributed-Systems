@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "DDIA-001",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 1,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Reliability as fault tolerance",
+    "trigger": "partial failure or crash",
+    "causal_chain": "Define observable service guarantees; map fault -> impact -> recovery -> verification",
+    "agent_actions": [
+      "Locate code paths and state affected by: partial failure or crash",
+      "Derive a testable hypothesis: Define observable service guarantees; map fault -> impact -> recovery -> verification",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Inject process termination during committed work; verify durable state and restart behavior",
+    "counterexample_or_failure_mode": "A successful HTTP response alone does not prove durable persistence",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-002",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 1,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Scalability as workload-specific",
+    "trigger": "rising latency under traffic",
+    "causal_chain": "Characterize workload, growth dimension and bottleneck before scaling",
+    "agent_actions": [
+      "Locate code paths and state affected by: rising latency under traffic",
+      "Derive a testable hypothesis: Characterize workload, growth dimension and bottleneck before scaling",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Record request mix, peak RPS, concurrency, dataset and P99 under load",
+    "counterexample_or_failure_mode": "Adding replicas does not fix serialized database writes",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-003",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 2,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Relational vs document vs graph models",
+    "trigger": "domain model selection",
+    "causal_chain": "Derive access patterns and relationship cardinality before storage choice",
+    "agent_actions": [
+      "Locate code paths and state affected by: domain model selection",
+      "Derive a testable hypothesis: Derive access patterns and relationship cardinality before storage choice",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Write 5 representative queries and measure joins/document update costs",
+    "counterexample_or_failure_mode": "A flexible schema is not automatically lower operational complexity",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-004",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 3,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Index amplification",
+    "trigger": "slow queries or expensive writes",
+    "causal_chain": "Read acceleration adds write maintenance and storage costs",
+    "agent_actions": [
+      "Locate code paths and state affected by: slow queries or expensive writes",
+      "Derive a testable hypothesis: Read acceleration adds write maintenance and storage costs",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Capture query plans, index size and write throughput before/after index",
+    "counterexample_or_failure_mode": "Indexing every column can make writes slower",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-005",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 3,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "LSM vs B-tree storage tradeoffs",
+    "trigger": "high write throughput and compaction stalls",
+    "causal_chain": "Write path buffering changes read amplification and compaction costs",
+    "agent_actions": [
+      "Locate code paths and state affected by: high write throughput and compaction stalls",
+      "Derive a testable hypothesis: Write path buffering changes read amplification and compaction costs",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Measure read/write amplification and tail latency during compaction",
+    "counterexample_or_failure_mode": "Sequential writes do not guarantee consistently low read latency",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-006",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 4,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Schema evolution and compatibility",
+    "trigger": "rolling deployment with old/new clients",
+    "causal_chain": "Multiple software versions coexist; encoding must tolerate mixed versions",
+    "agent_actions": [
+      "Locate code paths and state affected by: rolling deployment with old/new clients",
+      "Derive a testable hypothesis: Multiple software versions coexist; encoding must tolerate mixed versions",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Test old-reader/new-writer and new-reader/old-writer combinations",
+    "counterexample_or_failure_mode": "A database migration passing alone does not prove client compatibility",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-007",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 5,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Replication lag",
+    "trigger": "read-after-write requirements",
+    "causal_chain": "Async replication creates stale reads during lag and failover",
+    "agent_actions": [
+      "Locate code paths and state affected by: read-after-write requirements",
+      "Derive a testable hypothesis: Async replication creates stale reads during lag and failover",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Write then read across replicas; measure staleness and failover data loss",
+    "counterexample_or_failure_mode": "More replicas do not imply stronger consistency",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-008",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 5,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Leader failover and split brain",
+    "trigger": "leader election or primary switch",
+    "causal_chain": "Uncoordinated leadership may allow concurrent writers",
+    "agent_actions": [
+      "Locate code paths and state affected by: leader election or primary switch",
+      "Derive a testable hypothesis: Uncoordinated leadership may allow concurrent writers",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Simulate partition and failover; assert one valid writer via fencing",
+    "counterexample_or_failure_mode": "Health-check success does not establish exclusive leadership",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-009",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 6,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Hot partitions",
+    "trigger": "skewed tenant or key traffic",
+    "causal_chain": "Hash distribution of keys may still concentrate load on hot keys",
+    "agent_actions": [
+      "Locate code paths and state affected by: skewed tenant or key traffic",
+      "Derive a testable hypothesis: Hash distribution of keys may still concentrate load on hot keys",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Run skewed-key load and record per-partition throughput and P99",
+    "counterexample_or_failure_mode": "Adding partitions does not divide one hot key",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-010",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 7,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Lost update",
+    "trigger": "concurrent read-modify-write",
+    "causal_chain": "Two writers can overwrite based on stale state",
+    "agent_actions": [
+      "Locate code paths and state affected by: concurrent read-modify-write",
+      "Derive a testable hypothesis: Two writers can overwrite based on stale state",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Concurrent increment tests under target isolation level",
+    "counterexample_or_failure_mode": "Transactions without proper locking/version checks may still lose updates",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-011",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 7,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Write skew",
+    "trigger": "cross-row business constraints",
+    "causal_chain": "Snapshot isolation may allow individually valid writes to violate shared invariant",
+    "agent_actions": [
+      "Locate code paths and state affected by: cross-row business constraints",
+      "Derive a testable hypothesis: Snapshot isolation may allow individually valid writes to violate shared invariant",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Run two concurrent transactions against a shared limit",
+    "counterexample_or_failure_mode": "Checking constraint in application code alone may race",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-012",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 7,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Transactional atomicity",
+    "trigger": "multi-table mutation",
+    "causal_chain": "Partial commits break invariants",
+    "agent_actions": [
+      "Locate code paths and state affected by: multi-table mutation",
+      "Derive a testable hypothesis: Partial commits break invariants",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Crash at each mutation boundary; assert all-or-none state",
+    "counterexample_or_failure_mode": "An ORM transaction wrapper cannot cover external API calls",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-013",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 8,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Timeout ambiguity",
+    "trigger": "RPC request timed out",
+    "causal_chain": "A timeout cannot distinguish failed execution from lost response",
+    "agent_actions": [
+      "Locate code paths and state affected by: RPC request timed out",
+      "Derive a testable hypothesis: A timeout cannot distinguish failed execution from lost response",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Simulate response loss after commit; retry with idempotency token",
+    "counterexample_or_failure_mode": "Blind retry can duplicate side effects",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-014",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 9,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Linearizability",
+    "trigger": "real-time ordering required",
+    "causal_chain": "Operation must appear atomic and respect real-time precedence",
+    "agent_actions": [
+      "Locate code paths and state affected by: real-time ordering required",
+      "Derive a testable hypothesis: Operation must appear atomic and respect real-time precedence",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Record concurrent histories and check linearizability for critical keys",
+    "counterexample_or_failure_mode": "Eventually consistent reads cannot promise immediate visibility",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-015",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 9,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Consensus scope",
+    "trigger": "cluster coordination",
+    "causal_chain": "Consensus is needed for shared ordering under faults, not for every CRUD path",
+    "agent_actions": [
+      "Locate code paths and state affected by: cluster coordination",
+      "Derive a testable hypothesis: Consensus is needed for shared ordering under faults, not for every CRUD path",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Identify authority, quorum and partition behavior; test loss of minority",
+    "counterexample_or_failure_mode": "Consensus adds latency and operational complexity",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-016",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 10,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Batch replay",
+    "trigger": "recomputable analytics",
+    "causal_chain": "Immutable input plus deterministic processing enables replay",
+    "agent_actions": [
+      "Locate code paths and state affected by: recomputable analytics",
+      "Derive a testable hypothesis: Immutable input plus deterministic processing enables replay",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Run job twice and compare outputs, including partial failure recovery",
+    "counterexample_or_failure_mode": "Side-effectful jobs may not be replay-safe",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-017",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 11,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Event-time windows",
+    "trigger": "out-of-order events",
+    "causal_chain": "Processing time differs from event time; late events change aggregates",
+    "agent_actions": [
+      "Locate code paths and state affected by: out-of-order events",
+      "Derive a testable hypothesis: Processing time differs from event time; late events change aggregates",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Inject delayed events; verify watermark/late event policy",
+    "counterexample_or_failure_mode": "Window completeness cannot be assumed from wall clock",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DDIA-018",
+    "book": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "source_code": "DDIA",
+    "chapter_hint": 11,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Exactly-once effect vs delivery",
+    "trigger": "message broker consumers",
+    "causal_chain": "Duplicate delivery requires deduplication or transactional effects",
+    "agent_actions": [
+      "Locate code paths and state affected by: message broker consumers",
+      "Derive a testable hypothesis: Duplicate delivery requires deduplication or transactional effects",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Redeliver same event across crash boundary; assert one business effect",
+    "counterexample_or_failure_mode": "Broker exactly-once settings do not automatically cover external services",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-001",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 2,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "B-tree page splits",
+    "trigger": "random insert workload",
+    "causal_chain": "Ordered index insertion can cause page splits and write amplification",
+    "agent_actions": [
+      "Locate code paths and state affected by: random insert workload",
+      "Derive a testable hypothesis: Ordered index insertion can cause page splits and write amplification",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Benchmark sequential versus random keys and page write counts",
+    "counterexample_or_failure_mode": "Monotonic keys can create contention at rightmost page",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-002",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 3,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "On-disk format invariants",
+    "trigger": "binary storage formats",
+    "causal_chain": "Page metadata and checksums govern safe interpretation",
+    "agent_actions": [
+      "Locate code paths and state affected by: binary storage formats",
+      "Derive a testable hypothesis: Page metadata and checksums govern safe interpretation",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Corrupt header/length/checksum bytes; ensure controlled failure",
+    "counterexample_or_failure_mode": "A valid parser on good inputs says nothing about corruption recovery",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-003",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 4,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Buffer pool eviction",
+    "trigger": "database memory pressure",
+    "causal_chain": "Cached pages trade memory for disk I/O; eviction impacts tail latency",
+    "agent_actions": [
+      "Locate code paths and state affected by: database memory pressure",
+      "Derive a testable hypothesis: Cached pages trade memory for disk I/O; eviction impacts tail latency",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Vary working set relative to cache; measure miss ratio and P99",
+    "counterexample_or_failure_mode": "More cache may not help write contention",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-004",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 5,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Write-ahead logging",
+    "trigger": "durable commit path",
+    "causal_chain": "Log must reach durable storage before dependent pages to recover committed writes",
+    "agent_actions": [
+      "Locate code paths and state affected by: durable commit path",
+      "Derive a testable hypothesis: Log must reach durable storage before dependent pages to recover committed writes",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Kill process at write/log/flush boundaries; reopen and compare invariants",
+    "counterexample_or_failure_mode": "Calling fsync on an unrelated file does not establish durability",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-005",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 5,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Recovery redo and undo",
+    "trigger": "restart after crash",
+    "causal_chain": "Recovery reconciles committed and uncommitted changes",
+    "agent_actions": [
+      "Locate code paths and state affected by: restart after crash",
+      "Derive a testable hypothesis: Recovery reconciles committed and uncommitted changes",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Fault-inject between log and page flush; verify committed-only state",
+    "counterexample_or_failure_mode": "A clean shutdown is not a crash recovery test",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-006",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 7,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "LSM compaction debt",
+    "trigger": "write-heavy storage",
+    "causal_chain": "Buffered writes defer merge work that can later compete with foreground I/O",
+    "agent_actions": [
+      "Locate code paths and state affected by: write-heavy storage",
+      "Derive a testable hypothesis: Buffered writes defer merge work that can later compete with foreground I/O",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Benchmark steady-state load with compaction enabled and disk saturation",
+    "counterexample_or_failure_mode": "Initial burst benchmark can conceal long-term cost",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-007",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 9,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Failure detector uncertainty",
+    "trigger": "distributed membership",
+    "causal_chain": "Heartbeat timeout suggests suspicion, not proof of crash",
+    "agent_actions": [
+      "Locate code paths and state affected by: distributed membership",
+      "Derive a testable hypothesis: Heartbeat timeout suggests suspicion, not proof of crash",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Inject latency and packet loss; verify no unsafe takeover",
+    "counterexample_or_failure_mode": "A delayed healthy node can be mistaken for failed",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-008",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 10,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Leader election term fencing",
+    "trigger": "concurrent leaders",
+    "causal_chain": "Monotonic epochs/terms prevent old leaders from committing after replacement",
+    "agent_actions": [
+      "Locate code paths and state affected by: concurrent leaders",
+      "Derive a testable hypothesis: Monotonic epochs/terms prevent old leaders from committing after replacement",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Delay old leader messages after new election; verify rejection",
+    "counterexample_or_failure_mode": "Leader election alone without fencing can leave stale writes",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-009",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 11,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Consistency vs replication strategy",
+    "trigger": "read replica design",
+    "causal_chain": "Replication topology determines visibility and availability tradeoffs",
+    "agent_actions": [
+      "Locate code paths and state affected by: read replica design",
+      "Derive a testable hypothesis: Replication topology determines visibility and availability tradeoffs",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Test reads under replication lag and partition",
+    "counterexample_or_failure_mode": "Replication count alone does not define consistency",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-010",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 12,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Anti-entropy convergence",
+    "trigger": "replica reconciliation",
+    "causal_chain": "Digest-based exchange detects and repairs divergent state",
+    "agent_actions": [
+      "Locate code paths and state affected by: replica reconciliation",
+      "Derive a testable hypothesis: Digest-based exchange detects and repairs divergent state",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Partition then reconnect; verify state convergence and bounded repair",
+    "counterexample_or_failure_mode": "Gossip dissemination does not imply immediate consistency",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-011",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 13,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Distributed commit blocking",
+    "trigger": "cross-service atomic update",
+    "causal_chain": "Coordinated commit can block under coordinator failure",
+    "agent_actions": [
+      "Locate code paths and state affected by: cross-service atomic update",
+      "Derive a testable hypothesis: Coordinated commit can block under coordinator failure",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Kill coordinator in prepare phase; measure availability and recovery",
+    "counterexample_or_failure_mode": "Two-phase commit does not solve arbitrary external side effects",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DBI-012",
+    "book": "Database Internals",
+    "author": "Alex Petrov",
+    "source_code": "DBI",
+    "chapter_hint": 14,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Consensus quorum intersection",
+    "trigger": "replicated state machine",
+    "causal_chain": "Overlapping quorums preserve committed ordering under assumptions",
+    "agent_actions": [
+      "Locate code paths and state affected by: replicated state machine",
+      "Derive a testable hypothesis: Overlapping quorums preserve committed ordering under assumptions",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Partition cluster and verify only quorum side commits",
+    "counterexample_or_failure_mode": "Majority vote without stable terms/log checks is insufficient",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "OSTEP-001",
+    "book": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+    "source_code": "OSTEP",
+    "chapter_hint": 4,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "CPU virtualization",
+    "trigger": "CPU-bound workers",
+    "causal_chain": "Time-sharing creates scheduling delay under contention",
+    "agent_actions": [
+      "Locate code paths and state affected by: CPU-bound workers",
+      "Derive a testable hypothesis: Time-sharing creates scheduling delay under contention",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Load multiple CPU-bound tasks; compare runnable queue and latency",
+    "counterexample_or_failure_mode": "High CPU utilization alone does not identify slow code",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "OSTEP-002",
+    "book": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+    "source_code": "OSTEP",
+    "chapter_hint": 18,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Paging and TLB locality",
+    "trigger": "large random access workload",
+    "causal_chain": "Virtual memory translation and cache locality affect access cost",
+    "agent_actions": [
+      "Locate code paths and state affected by: large random access workload",
+      "Derive a testable hypothesis: Virtual memory translation and cache locality affect access cost",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Compare sequential/random access and working-set sizes",
+    "counterexample_or_failure_mode": "Algorithmic complexity alone does not predict cache behavior",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "OSTEP-003",
+    "book": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+    "source_code": "OSTEP",
+    "chapter_hint": 26,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Concurrency interleavings",
+    "trigger": "shared mutable state",
+    "causal_chain": "Correctness depends on all permitted execution interleavings",
+    "agent_actions": [
+      "Locate code paths and state affected by: shared mutable state",
+      "Derive a testable hypothesis: Correctness depends on all permitted execution interleavings",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Stress shared updates with barriers and randomized schedules",
+    "counterexample_or_failure_mode": "Passing a single-thread test cannot establish thread safety",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "OSTEP-004",
+    "book": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+    "source_code": "OSTEP",
+    "chapter_hint": 28,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Locks and contention",
+    "trigger": "critical section throughput",
+    "causal_chain": "Lock protects state but serializes work and can cause deadlock",
+    "agent_actions": [
+      "Locate code paths and state affected by: critical section throughput",
+      "Derive a testable hypothesis: Lock protects state but serializes work and can cause deadlock",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Measure lock wait time and throughput under concurrency",
+    "counterexample_or_failure_mode": "Adding a mutex everywhere can reduce throughput or deadlock",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "OSTEP-005",
+    "book": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+    "source_code": "OSTEP",
+    "chapter_hint": 30,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Condition variables",
+    "trigger": "producer-consumer coordination",
+    "causal_chain": "Waiting must re-check predicates after wakeups",
+    "agent_actions": [
+      "Locate code paths and state affected by: producer-consumer coordination",
+      "Derive a testable hypothesis: Waiting must re-check predicates after wakeups",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Spurious wakeup and multi-consumer stress tests",
+    "counterexample_or_failure_mode": "Signal is not a durable work queue",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "OSTEP-006",
+    "book": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+    "source_code": "OSTEP",
+    "chapter_hint": 32,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Concurrency bugs",
+    "trigger": "deadlock and races",
+    "causal_chain": "Lock order and shared state access determine failure",
+    "agent_actions": [
+      "Locate code paths and state affected by: deadlock and races",
+      "Derive a testable hypothesis: Lock order and shared state access determine failure",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Run thread sanitizer or deterministic concurrency test; test lock order",
+    "counterexample_or_failure_mode": "Low observed failure rate is not proof of absence",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "OSTEP-007",
+    "book": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+    "source_code": "OSTEP",
+    "chapter_hint": 37,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Disk I/O and scheduling",
+    "trigger": "high storage latency",
+    "causal_chain": "Seek pattern and queue depth shape service time",
+    "agent_actions": [
+      "Locate code paths and state affected by: high storage latency",
+      "Derive a testable hypothesis: Seek pattern and queue depth shape service time",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Compare sequential/random I/O with bounded concurrency",
+    "counterexample_or_failure_mode": "More threads can worsen disk queue latency",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "OSTEP-008",
+    "book": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+    "source_code": "OSTEP",
+    "chapter_hint": 42,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Crash consistency",
+    "trigger": "file persistence",
+    "causal_chain": "Write ordering and atomic replacement determine recoverability",
+    "agent_actions": [
+      "Locate code paths and state affected by: file persistence",
+      "Derive a testable hypothesis: Write ordering and atomic replacement determine recoverability",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Terminate process during write/rename/fsync sequence; verify state",
+    "counterexample_or_failure_mode": "Atomic rename does not imply durable data without correct sync",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "OSTEP-009",
+    "book": "Operating Systems: Three Easy Pieces",
+    "author": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+    "source_code": "OSTEP",
+    "chapter_hint": 47,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Distributed systems basics",
+    "trigger": "networked processes",
+    "causal_chain": "Independent failures and message delays require explicit protocols",
+    "agent_actions": [
+      "Locate code paths and state affected by: networked processes",
+      "Derive a testable hypothesis: Independent failures and message delays require explicit protocols",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Simulate timeout, duplicate and reorder scenarios",
+    "counterexample_or_failure_mode": "A shared-memory assumption fails across hosts",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "UDS-001",
+    "book": "Understanding Distributed Systems, 2nd Edition",
+    "author": "Roberto Vitillo",
+    "source_code": "UDS",
+    "chapter_hint": 2,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Reliable links",
+    "trigger": "network RPC",
+    "causal_chain": "Transport reliability is not equivalent to application exactly-once effects",
+    "agent_actions": [
+      "Locate code paths and state affected by: network RPC",
+      "Derive a testable hypothesis: Transport reliability is not equivalent to application exactly-once effects",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Drop reply after server commit and replay request",
+    "counterexample_or_failure_mode": "TCP delivery does not imply application transaction success",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "UDS-002",
+    "book": "Understanding Distributed Systems, 2nd Edition",
+    "author": "Roberto Vitillo",
+    "source_code": "UDS",
+    "chapter_hint": 3,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Network partition behavior",
+    "trigger": "unreachable service",
+    "causal_chain": "Partition forces explicit availability/consistency tradeoff",
+    "agent_actions": [
+      "Locate code paths and state affected by: unreachable service",
+      "Derive a testable hypothesis: Partition forces explicit availability/consistency tradeoff",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Isolate one dependency and test read/write semantics",
+    "counterexample_or_failure_mode": "Retries cannot repair a persistent partition",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "UDS-003",
+    "book": "Understanding Distributed Systems, 2nd Edition",
+    "author": "Roberto Vitillo",
+    "source_code": "UDS",
+    "chapter_hint": 4,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "API timeouts and retries",
+    "trigger": "remote dependency calls",
+    "causal_chain": "Timeout budget, retry count and backoff multiply load",
+    "agent_actions": [
+      "Locate code paths and state affected by: remote dependency calls",
+      "Derive a testable hypothesis: Timeout budget, retry count and backoff multiply load",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Simulate latency and errors; record retry amplification",
+    "counterexample_or_failure_mode": "Unbounded retries can turn overload into outage",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "UDS-004",
+    "book": "Understanding Distributed Systems, 2nd Edition",
+    "author": "Roberto Vitillo",
+    "source_code": "UDS",
+    "chapter_hint": 5,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Service discovery and load balancing",
+    "trigger": "dynamic service endpoints",
+    "causal_chain": "Routing policy changes failure and load distribution",
+    "agent_actions": [
+      "Locate code paths and state affected by: dynamic service endpoints",
+      "Derive a testable hypothesis: Routing policy changes failure and load distribution",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Remove instances under load and verify routing convergence",
+    "counterexample_or_failure_mode": "Round robin does not ensure equal work",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "UDS-005",
+    "book": "Understanding Distributed Systems, 2nd Edition",
+    "author": "Roberto Vitillo",
+    "source_code": "UDS",
+    "chapter_hint": 6,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Replication and consistency",
+    "trigger": "multi-node data",
+    "causal_chain": "Read/write policies determine stale read and failure behavior",
+    "agent_actions": [
+      "Locate code paths and state affected by: multi-node data",
+      "Derive a testable hypothesis: Read/write policies determine stale read and failure behavior",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Test replication lag, read-after-write and failover",
+    "counterexample_or_failure_mode": "More replicas can increase complexity without meeting consistency needs",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "UDS-006",
+    "book": "Understanding Distributed Systems, 2nd Edition",
+    "author": "Roberto Vitillo",
+    "source_code": "UDS",
+    "chapter_hint": 7,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Partitioning and hot keys",
+    "trigger": "scaling storage",
+    "causal_chain": "Shard key selection determines skew and reshard cost",
+    "agent_actions": [
+      "Locate code paths and state affected by: scaling storage",
+      "Derive a testable hypothesis: Shard key selection determines skew and reshard cost",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Measure per-shard load with production-like key distribution",
+    "counterexample_or_failure_mode": "Uniform synthetic keys hide hot tenants",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "UDS-007",
+    "book": "Understanding Distributed Systems, 2nd Edition",
+    "author": "Roberto Vitillo",
+    "source_code": "UDS",
+    "chapter_hint": 8,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Asynchronous messaging",
+    "trigger": "background jobs",
+    "causal_chain": "Queue decouples producers but adds duplicates, lag and poison messages",
+    "agent_actions": [
+      "Locate code paths and state affected by: background jobs",
+      "Derive a testable hypothesis: Queue decouples producers but adds duplicates, lag and poison messages",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Inject duplicate/poison messages; test DLQ and replay",
+    "counterexample_or_failure_mode": "Enqueue acknowledgement is not completion of work",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "UDS-008",
+    "book": "Understanding Distributed Systems, 2nd Edition",
+    "author": "Roberto Vitillo",
+    "source_code": "UDS",
+    "chapter_hint": 9,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Backpressure and load shedding",
+    "trigger": "overload",
+    "causal_chain": "Finite resources require admission control before queues explode",
+    "agent_actions": [
+      "Locate code paths and state affected by: overload",
+      "Derive a testable hypothesis: Finite resources require admission control before queues explode",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Ramp load past capacity; measure queue, rejection and recovery",
+    "counterexample_or_failure_mode": "Increasing queue length is not always higher capacity",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "UDS-009",
+    "book": "Understanding Distributed Systems, 2nd Edition",
+    "author": "Roberto Vitillo",
+    "source_code": "UDS",
+    "chapter_hint": 10,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Observability of distributed calls",
+    "trigger": "cross-service failures",
+    "causal_chain": "Correlation IDs and tracing link causal spans",
+    "agent_actions": [
+      "Locate code paths and state affected by: cross-service failures",
+      "Derive a testable hypothesis: Correlation IDs and tracing link causal spans",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Trigger failure across services and follow trace to dependency",
+    "counterexample_or_failure_mode": "Aggregate metrics alone cannot identify a single slow request",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DS4-001",
+    "book": "Distributed Systems, 4th Edition",
+    "author": "Maarten van Steen and Andrew S. Tanenbaum",
+    "source_code": "DS4",
+    "chapter_hint": 2,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Architectural middleware tradeoffs",
+    "trigger": "service boundary design",
+    "causal_chain": "Transparency can hide remote-call latency and failure",
+    "agent_actions": [
+      "Locate code paths and state affected by: service boundary design",
+      "Derive a testable hypothesis: Transparency can hide remote-call latency and failure",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Count remote calls on hot path; inject remote failure",
+    "counterexample_or_failure_mode": "Remote procedure calls are not local function calls",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DS4-002",
+    "book": "Distributed Systems, 4th Edition",
+    "author": "Maarten van Steen and Andrew S. Tanenbaum",
+    "source_code": "DS4",
+    "chapter_hint": 3,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Process and virtualization isolation",
+    "trigger": "multi-process deployment",
+    "causal_chain": "Isolation boundary affects failure blast radius and IPC overhead",
+    "agent_actions": [
+      "Locate code paths and state affected by: multi-process deployment",
+      "Derive a testable hypothesis: Isolation boundary affects failure blast radius and IPC overhead",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Kill one worker and observe sibling isolation",
+    "counterexample_or_failure_mode": "Containers do not guarantee fault isolation from shared database",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DS4-003",
+    "book": "Distributed Systems, 4th Edition",
+    "author": "Maarten van Steen and Andrew S. Tanenbaum",
+    "source_code": "DS4",
+    "chapter_hint": 4,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Communication semantics",
+    "trigger": "request reply protocols",
+    "causal_chain": "Message duplication/loss/reorder shape application protocol",
+    "agent_actions": [
+      "Locate code paths and state affected by: request reply protocols",
+      "Derive a testable hypothesis: Message duplication/loss/reorder shape application protocol",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Inject duplicate, reorder, loss and delay",
+    "counterexample_or_failure_mode": "A retry policy without request identity can duplicate writes",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DS4-004",
+    "book": "Distributed Systems, 4th Edition",
+    "author": "Maarten van Steen and Andrew S. Tanenbaum",
+    "source_code": "DS4",
+    "chapter_hint": 5,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Naming and discovery",
+    "trigger": "dynamic topology",
+    "causal_chain": "Names require binding and invalidation semantics",
+    "agent_actions": [
+      "Locate code paths and state affected by: dynamic topology",
+      "Derive a testable hypothesis: Names require binding and invalidation semantics",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Change endpoint mid-request; validate cache expiry and recovery",
+    "counterexample_or_failure_mode": "DNS update is not instantaneous everywhere",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DS4-005",
+    "book": "Distributed Systems, 4th Edition",
+    "author": "Maarten van Steen and Andrew S. Tanenbaum",
+    "source_code": "DS4",
+    "chapter_hint": 6,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Clock ordering",
+    "trigger": "distributed event ordering",
+    "causal_chain": "Wall clocks can drift; causality is not identical to timestamp order",
+    "agent_actions": [
+      "Locate code paths and state affected by: distributed event ordering",
+      "Derive a testable hypothesis: Wall clocks can drift; causality is not identical to timestamp order",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Skew clocks and verify ordering logic",
+    "counterexample_or_failure_mode": "Sorting by wall-clock timestamp does not ensure causality",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DS4-006",
+    "book": "Distributed Systems, 4th Edition",
+    "author": "Maarten van Steen and Andrew S. Tanenbaum",
+    "source_code": "DS4",
+    "chapter_hint": 7,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Consistency models",
+    "trigger": "shared distributed data",
+    "causal_chain": "Define required visibility guarantees per operation",
+    "agent_actions": [
+      "Locate code paths and state affected by: shared distributed data",
+      "Derive a testable hypothesis: Define required visibility guarantees per operation",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Build concurrent history and check promised consistency",
+    "counterexample_or_failure_mode": "Calling data eventually consistent does not define acceptable staleness",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DS4-007",
+    "book": "Distributed Systems, 4th Edition",
+    "author": "Maarten van Steen and Andrew S. Tanenbaum",
+    "source_code": "DS4",
+    "chapter_hint": 8,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Fault tolerance and reliable client-server",
+    "trigger": "RPC failures",
+    "causal_chain": "Crash/omission/timing faults make reply interpretation ambiguous",
+    "agent_actions": [
+      "Locate code paths and state affected by: RPC failures",
+      "Derive a testable hypothesis: Crash/omission/timing faults make reply interpretation ambiguous",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Drop reply after commit; verify dedupe and reconciliation",
+    "counterexample_or_failure_mode": "Timeout is not proof of rollback",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "DS4-008",
+    "book": "Distributed Systems, 4th Edition",
+    "author": "Maarten van Steen and Andrew S. Tanenbaum",
+    "source_code": "DS4",
+    "chapter_hint": 9,
+    "chapter_verification": "chapter-anchor-needs-review",
+    "mechanism": "Security trust boundaries",
+    "trigger": "distributed identity",
+    "causal_chain": "Authentication and authorization must cross each trust boundary",
+    "agent_actions": [
+      "Locate code paths and state affected by: distributed identity",
+      "Derive a testable hypothesis: Authentication and authorization must cross each trust boundary",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Attempt cross-tenant and replay attacks",
+    "counterexample_or_failure_mode": "Internal network location does not grant authorization",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-001",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 2,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "USE resource method",
+    "trigger": "resource bottleneck investigation",
+    "causal_chain": "For each resource inspect utilization, saturation and errors",
+    "agent_actions": [
+      "Locate code paths and state affected by: resource bottleneck investigation",
+      "Derive a testable hypothesis: For each resource inspect utilization, saturation and errors",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Record CPU/memory/disk/network USE table under representative load",
+    "counterexample_or_failure_mode": "High utilization without saturation may be normal",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-002",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 2,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "RED service method",
+    "trigger": "service health diagnosis",
+    "causal_chain": "Rate/errors/duration characterize user-facing requests",
+    "agent_actions": [
+      "Locate code paths and state affected by: service health diagnosis",
+      "Derive a testable hypothesis: Rate/errors/duration characterize user-facing requests",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Record RPS, error rate and latency distribution by route",
+    "counterexample_or_failure_mode": "Average latency conceals tail problems",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-003",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 2,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Scientific diagnosis cycle",
+    "trigger": "performance regression",
+    "causal_chain": "Hypothesis -> instrumentation -> data -> revised hypothesis",
+    "agent_actions": [
+      "Locate code paths and state affected by: performance regression",
+      "Derive a testable hypothesis: Hypothesis -> instrumentation -> data -> revised hypothesis",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "State falsifiable prediction and capture before/after traces",
+    "counterexample_or_failure_mode": "Changing multiple parameters prevents causal attribution",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-004",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 2,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Queueing theory",
+    "trigger": "rising P99 under load",
+    "causal_chain": "Arrival rate near service capacity increases waiting time nonlinearly",
+    "agent_actions": [
+      "Locate code paths and state affected by: rising P99 under load",
+      "Derive a testable hypothesis: Arrival rate near service capacity increases waiting time nonlinearly",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Load ramp and plot throughput, queue depth and P99",
+    "counterexample_or_failure_mode": "Average CPU may hide serial bottlenecks",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-005",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 2,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Amdahl limit",
+    "trigger": "parallelization proposal",
+    "causal_chain": "Serial fraction bounds maximum speedup",
+    "agent_actions": [
+      "Locate code paths and state affected by: parallelization proposal",
+      "Derive a testable hypothesis: Serial fraction bounds maximum speedup",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Measure serial share and compare observed speedup across worker counts",
+    "counterexample_or_failure_mode": "Doubling workers does not double throughput",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-006",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 2,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Percentiles and multimodality",
+    "trigger": "latency SLO",
+    "causal_chain": "Mean conceals rare expensive paths and multiple populations",
+    "agent_actions": [
+      "Locate code paths and state affected by: latency SLO",
+      "Derive a testable hypothesis: Mean conceals rare expensive paths and multiple populations",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Report P50/P95/P99 and histogram by request type",
+    "counterexample_or_failure_mode": "Single average cannot represent tail latency",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-007",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 5,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "On-CPU vs off-CPU",
+    "trigger": "slow application",
+    "causal_chain": "CPU execution and blocked waiting require different diagnoses",
+    "agent_actions": [
+      "Locate code paths and state affected by: slow application",
+      "Derive a testable hypothesis: CPU execution and blocked waiting require different diagnoses",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Collect CPU profile and off-CPU stacks for same load",
+    "counterexample_or_failure_mode": "CPU flame graph alone misses lock and I/O waits",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-008",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 6,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "CPU run queue saturation",
+    "trigger": "CPU latency",
+    "causal_chain": "Runnable threads waiting for CPU indicate contention",
+    "agent_actions": [
+      "Locate code paths and state affected by: CPU latency",
+      "Derive a testable hypothesis: Runnable threads waiting for CPU indicate contention",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Capture run queue latency and CPU utilization during load",
+    "counterexample_or_failure_mode": "High load average can include non-CPU waits",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-009",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 7,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Memory pressure and working set",
+    "trigger": "memory-related slowdown",
+    "causal_chain": "Working set larger than available memory drives reclaim and stalls",
+    "agent_actions": [
+      "Locate code paths and state affected by: memory-related slowdown",
+      "Derive a testable hypothesis: Working set larger than available memory drives reclaim and stalls",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Measure RSS, faults, PSI and swap/reclaim during test",
+    "counterexample_or_failure_mode": "Large allocated memory is not identical to memory pressure",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-010",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 8,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "File system caching",
+    "trigger": "I/O benchmarks",
+    "causal_chain": "Page cache can make a disk test measure RAM instead",
+    "agent_actions": [
+      "Locate code paths and state affected by: I/O benchmarks",
+      "Derive a testable hypothesis: Page cache can make a disk test measure RAM instead",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Separate cold/warm cache trials; record cache conditions",
+    "counterexample_or_failure_mode": "Fast cached reads do not measure physical disk throughput",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-011",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 9,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Disk saturation and latency",
+    "trigger": "storage bottleneck",
+    "causal_chain": "Queue depth, IOPS and service times reveal saturation",
+    "agent_actions": [
+      "Locate code paths and state affected by: storage bottleneck",
+      "Derive a testable hypothesis: Queue depth, IOPS and service times reveal saturation",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Record iostat latency/utilization plus application P99",
+    "counterexample_or_failure_mode": "IOPS without request size is not comparable",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-012",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 10,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Network retransmission and backlog",
+    "trigger": "slow network calls",
+    "causal_chain": "Loss, congestion and queue backlog cause delays",
+    "agent_actions": [
+      "Locate code paths and state affected by: slow network calls",
+      "Derive a testable hypothesis: Loss, congestion and queue backlog cause delays",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Capture retransmits, RTT and connection backlog under load",
+    "counterexample_or_failure_mode": "Ping RTT alone does not explain application latency",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-013",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 11,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Cloud resource throttling",
+    "trigger": "container latency",
+    "causal_chain": "Quotas and noisy neighbors affect observed capacity",
+    "agent_actions": [
+      "Locate code paths and state affected by: container latency",
+      "Derive a testable hypothesis: Quotas and noisy neighbors affect observed capacity",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Capture cgroup throttling and PSI alongside latency",
+    "counterexample_or_failure_mode": "Host CPU idle does not rule out container CPU throttling",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-014",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 12,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "Benchmark representativeness",
+    "trigger": "performance claims",
+    "causal_chain": "Workload, warmup and measurement bias can invalidate comparisons",
+    "agent_actions": [
+      "Locate code paths and state affected by: performance claims",
+      "Derive a testable hypothesis: Workload, warmup and measurement bias can invalidate comparisons",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Run repeated baseline/candidate tests with same mix and confidence bounds",
+    "counterexample_or_failure_mode": "Microbenchmark improvement does not guarantee end-to-end improvement",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-015",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 13,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "perf profiling",
+    "trigger": "CPU bottleneck confirmed",
+    "causal_chain": "Samples identify hot execution stacks",
+    "agent_actions": [
+      "Locate code paths and state affected by: CPU bottleneck confirmed",
+      "Derive a testable hypothesis: Samples identify hot execution stacks",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Capture perf record/report and correlate with workload",
+    "counterexample_or_failure_mode": "Hot function need not be root cause of wall-clock latency",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  },
+  {
+    "id": "PERF-016",
+    "book": "Systems Performance, 2nd Edition",
+    "author": "Brendan Gregg",
+    "source_code": "PERF",
+    "chapter_hint": 15,
+    "chapter_verification": "chapter-title-confirmed",
+    "mechanism": "eBPF tracing",
+    "trigger": "kernel path investigation",
+    "causal_chain": "Low-level events expose syscall/queue/latency paths",
+    "agent_actions": [
+      "Locate code paths and state affected by: kernel path investigation",
+      "Derive a testable hypothesis: Low-level events expose syscall/queue/latency paths",
+      "Implement the smallest justified change, with rollback plan"
+    ],
+    "verification": "Trace selected probes with bounded overhead and document privileges",
+    "counterexample_or_failure_mode": "Tracing overhead and missing events can distort measurements",
+    "required_evidence": [
+      "source code paths",
+      "baseline or failing reproduction",
+      "executed test or measurement",
+      "result and limitations"
+    ],
+    "status": "engineering synthesis from source concepts; not verbatim book text"
+  }
+]

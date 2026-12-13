@@ -1,0 +1,46 @@
+{
+  "fixture": "synthetic SQLite ledger, NOT an external real repository",
+  "mechanisms": [
+    "DDIA-010",
+    "DDIA-012",
+    "DDIA-018"
+  ],
+  "timestamp_utc": "2026-12-13T06:47:09.315402+00:00",
+  "baseline_sha256": "218ac67c0860747399193b8d0f6243b37eab360410e7dbc7717270ccb47f19ed",
+  "patched_sha256": "b22ff7993fbcc77bef9d222f5eff232989ac2e6b0422f719b9852f24f52ea1e7",
+  "before": {
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "-m",
+      "unittest",
+      "test_contract",
+      "-v"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "test_duplicate_request_does_not_double_charge (test_contract.LedgerContract.test_duplicate_request_does_not_double_charge) ... FAIL\ntest_one_payment (test_contract.LedgerContract.test_one_payment) ... ok\ntest_reopen_keeps_deduplication (test_contract.LedgerContract.test_reopen_keeps_deduplication) ... FAIL\ntest_same_key_different_merchant_is_distinct (test_contract.LedgerContract.test_same_key_different_merchant_is_distinct) ... ok\n\n======================================================================\nFAIL: test_duplicate_request_does_not_double_charge (test_contract.LedgerContract.test_duplicate_request_does_not_double_charge)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpbm7nq_0_/test_contract.py\", line 11, in test_duplicate_request_does_not_double_charge\n    db=os.path.join(d,'ledger.db');apply(db,'m','a',100);self.assertEqual(apply(db,'m','a',100),100)\n                                                         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 200 != 100\n\n======================================================================\nFAIL: test_reopen_keeps_deduplication (test_contract.LedgerContract.test_reopen_keeps_deduplication)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpbm7nq_0_/test_contract.py\", line 17, in test_reopen_keeps_deduplication\n    db=os.path.join(d,'ledger.db');apply(db,'m','a',100);self.assertEqual(apply(db,'m','a',100),100)\n                                                         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 200 != 100\n\n----------------------------------------------------------------------\nRan 4 tests in 0.023s\n\nFAILED (failures=2)\n"
+  },
+  "patch": {
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "repair.py"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "after": {
+    "command": [
+      "/opt/pyvenv/bin/python",
+      "-m",
+      "unittest",
+      "test_contract",
+      "-v"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_duplicate_request_does_not_double_charge (test_contract.LedgerContract.test_duplicate_request_does_not_double_charge) ... ok\ntest_one_payment (test_contract.LedgerContract.test_one_payment) ... ok\ntest_reopen_keeps_deduplication (test_contract.LedgerContract.test_reopen_keeps_deduplication) ... ok\ntest_same_key_different_merchant_is_distinct (test_contract.LedgerContract.test_same_key_different_merchant_is_distinct) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.012s\n\nOK\n"
+  },
+  "qualified_fixture": true,
+  "real_repository_qualified": false
+}

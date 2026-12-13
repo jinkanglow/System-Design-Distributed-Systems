@@ -1,0 +1,32 @@
+{
+  "superpowers": {
+    "verified": true,
+    "files": 239,
+    "archive_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "skills": 15
+  },
+  "archify": {
+    "verified": true,
+    "files": 2420,
+    "archive_commit": "e49d268e89f10970039b2e14975a2da39720fa73",
+    "skills": 6
+  },
+  "cc-thinking-skills": {
+    "verified": true,
+    "files": 377,
+    "archive_commit": "7b8fece345dfaa11773be7152ccd194589cb5437",
+    "skills": 28
+  },
+  "system-design-skills": {
+    "verified": true,
+    "files": 198,
+    "archive_commit": "228d57dc6fa7627a6426553fdd6ad0040e36f361",
+    "skills": 22
+  },
+  "system-design-primer": {
+    "verified": true,
+    "files": 139,
+    "archive_commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+    "skills": 0
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "index": {
+      "parsed": 3,
+      "reused": 0,
+      "deleted": []
+    },
+    "cache": "miss",
+    "native_status": "ok",
+    "seconds": 1.3345001719999345,
+    "historical": false
+  },
+  {
+    "index": {
+      "parsed": 0,
+      "reused": 5,
+      "deleted": []
+    },
+    "cache": "hit",
+    "native_status": "ok",
+    "seconds": 1.3345001719999345,
+    "historical": true
+  }
+]

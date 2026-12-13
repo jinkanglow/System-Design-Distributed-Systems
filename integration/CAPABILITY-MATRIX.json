@@ -1,0 +1,38 @@
+[
+  {
+    "capability": "Skill routing",
+    "provider": "cc-thinking-skills",
+    "local_state": "documented adapter",
+    "acceptance": "routing test including NONE"
+  },
+  {
+    "capability": "Implementation workflow",
+    "provider": "obra/superpowers",
+    "local_state": "documented adapter",
+    "acceptance": "worktree and TDD live agent run"
+  },
+  {
+    "capability": "System design",
+    "provider": "proyecto26/system-design-skills",
+    "local_state": "documented adapter",
+    "acceptance": "design and implementation handoff"
+  },
+  {
+    "capability": "Architecture diagnosis",
+    "provider": "tt-a1i/archify",
+    "local_state": "documented adapter",
+    "acceptance": "live code-analysis artifact"
+  },
+  {
+    "capability": "Performance diagnosis",
+    "provider": "Systems Performance",
+    "local_state": "mechanism encoded",
+    "acceptance": "repeatable controlled benchmark"
+  },
+  {
+    "capability": "Regression qualification",
+    "provider": "local v4.1",
+    "local_state": "packaged harness",
+    "acceptance": "real agent paired trial"
+  }
+]

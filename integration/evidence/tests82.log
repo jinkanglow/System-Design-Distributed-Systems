@@ -1,0 +1,50 @@
+test_cache (test_acceleration_v81.AccelerationTests.test_cache) ... ok
+test_cycle (test_acceleration_v81.AccelerationTests.test_cycle) ... ok
+test_incremental (test_acceleration_v81.AccelerationTests.test_incremental) ... ok
+test_parallel (test_acceleration_v81.AccelerationTests.test_parallel) ... ok
+test_reject_write (test_acceleration_v81.AccelerationTests.test_reject_write) ... ok
+test_dry_run (test_benchmark.BenchmarkTests.test_dry_run) ... ok
+test_hidden_not_agent_visible (test_benchmark.BenchmarkTests.test_hidden_not_agent_visible) ... ok
+test_manifest (test_benchmark.BenchmarkTests.test_manifest) ... ok
+test_bad_commit (test_external_v75.External.test_bad_commit) ... ok
+test_projection (test_external_v75.External.test_projection) ... ok
+test_books (test_foundation.Foundation.test_books) ... ok
+test_contracts (test_foundation.Foundation.test_contracts) ... ok
+test_sources (test_foundation.Foundation.test_sources) ... ok
+test_layers_and_links (test_knowledge_v7.KnowledgeV7.test_layers_and_links) ... ok
+test_provenance (test_knowledge_v7.KnowledgeV7.test_provenance) ... ok
+test_card_schema (test_mechanism_library.MechanismLibraryTests.test_card_schema) ... ok
+test_query (test_mechanism_library.MechanismLibraryTests.test_query) ... ok
+test_routing (test_mechanism_library.MechanismLibraryTests.test_routing) ... ok
+test_archive_inventory (test_native_v82.NativeIntegration.test_archive_inventory) ... ok
+test_native_discovery_cache_and_change (test_native_v82.NativeIntegration.test_native_discovery_cache_and_change) ... ok
+test_overlay_hook (test_native_v82.NativeIntegration.test_overlay_hook) ... ok
+test_parallel_and_fresh (test_native_v82.NativeIntegration.test_parallel_and_fresh) ... ok
+test_rejects_missing_skills (test_package.PackageTest.test_rejects_missing_skills) ... ok
+test_structure (test_package.PackageTest.test_structure) ... ok
+test_all_specs_gate_fails_closed (test_qualification_v71.QualificationTests.test_all_specs_gate_fails_closed) ... ok
+test_no_unverified_page_numbers (test_qualification_v71.QualificationTests.test_no_unverified_page_numbers) ... ok
+test_schema_gate (test_qualification_v71.QualificationTests.test_schema_gate) ... ok
+test_72_records_and_60_distinct_drafts (test_qualification_v72.QualificationV72.test_72_records_and_60_distinct_drafts) ... ok
+test_agent_brief (test_qualification_v72.QualificationV72.test_agent_brief) ... ok
+test_source_gate_rejects_unverified (test_qualification_v72.QualificationV72.test_source_gate_rejects_unverified) ... ok
+test_structural_gate (test_qualification_v72.QualificationV72.test_structural_gate) ... ok
+test_local_git_worktree_with_mock_repair (test_repository_repair_v74.RepairWorkflowTests.test_local_git_worktree_with_mock_repair) ... ok
+test_fast (test_runtime_v8.RuntimeTests.test_fast) ... ok
+test_high_risk_escalates (test_runtime_v8.RuntimeTests.test_high_risk_escalates) ... ok
+test_invalid_commit (test_runtime_v8.RuntimeTests.test_invalid_commit) ... ok
+test_inventory (test_runtime_v8.RuntimeTests.test_inventory) ... ok
+test_unverified (test_runtime_v8.RuntimeTests.test_unverified) ... ok
+test_performance_gate (test_v3.V3Tests.test_performance_gate) ... ok
+test_skill_frontmatter (test_v3.V3Tests.test_skill_frontmatter) ... ok
+test_thinking_gate (test_v3.V3Tests.test_thinking_gate) ... ok
+test_audit (test_v41.TestV41.test_audit) ... ok
+test_install_non_destructive (test_v41.TestV41.test_install_non_destructive) ... ok
+test_all_72_have_audit_records (test_v73.EvidenceTests.test_all_72_have_audit_records) ... ok
+test_no_lexical_match_claims_qualification (test_v73.EvidenceTests.test_no_lexical_match_claims_qualification) ... ok
+test_source_sha256_present (test_v73.EvidenceTests.test_source_sha256_present) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 21.930s
+
+OK

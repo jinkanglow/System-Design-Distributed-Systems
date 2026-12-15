@@ -1,7 +1,28 @@
 {
-  "superpowers": "obra/superpowers",
-  "archify": "tt-a1i/archify",
-  "cc-thinking-skills": "tjboudreaux/cc-thinking-skills",
-  "system-design-skills": "proyecto26/system-design-skills",
-  "system-design-primer": "donnemartin/system-design-primer"
+  "_note": "Each entry MUST include a 'sha' field pinned to a full 40-character commit SHA before use in a reproducible build. A null sha is a placeholder that must be resolved. Never build from a floating ref (main, master, or a tag).",
+  "superpowers": {
+    "repo": "obra/superpowers",
+    "sha": null,
+    "sha_required": true
+  },
+  "archify": {
+    "repo": "tt-a1i/archify",
+    "sha": null,
+    "sha_required": true
+  },
+  "cc-thinking-skills": {
+    "repo": "tjboudreaux/cc-thinking-skills",
+    "sha": null,
+    "sha_required": true
+  },
+  "system-design-skills": {
+    "repo": "proyecto26/system-design-skills",
+    "sha": null,
+    "sha_required": true
+  },
+  "system-design-primer": {
+    "repo": "donnemartin/system-design-primer",
+    "sha": null,
+    "sha_required": true
+  }
 }

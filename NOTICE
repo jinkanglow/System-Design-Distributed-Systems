@@ -1,0 +1,59 @@
+System Design Superpowers
+Copyright 2024 JIN KANG
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full terms.
+
+This product incorporates material from the following upstream projects.
+Each project retains its own copyright and license; this NOTICE file does
+not alter those terms. The combined package does not assert a single
+unified license over upstream content.
+
+---
+
+obra/superpowers
+  License : MIT
+  Source  : https://github.com/obra/superpowers
+  Used as : implementation-workflow skill provider
+
+---
+
+tt-a1i/archify
+  License : Apache-2.0 and MIT (see upstream LICENSE files)
+  Source  : https://github.com/tt-a1i/archify
+  Used as : architecture-diagnosis skill provider
+
+---
+
+tjboudreaux/cc-thinking-skills
+  License : MIT
+  Source  : https://github.com/tjboudreaux/cc-thinking-skills
+  Used as : skill-routing provider
+
+---
+
+proyecto26/system-design-skills
+  License : MIT
+  Attribution: Made with love by Proyecto 26
+  Source  : https://github.com/proyecto26/system-design-skills
+  Used as : system-design skill provider
+
+---
+
+donnemartin/system-design-primer
+  License : Creative Commons Attribution 4.0 International (CC BY 4.0)
+  Copyright 2017 Donne Martin
+  Source  : https://github.com/donnemartin/system-design-primer
+  Used as : reference material only (not bundled; linked in LIFECYCLE.md)
+  Note    : The CC BY 4.0 license requires attribution for any derivative
+            works. This NOTICE satisfies that requirement for the
+            combined package. Redistribution of system-design-primer
+            content must retain this attribution.
+
+---
+
+SHA pinning notice
+  runtime/upstreams.json lists sha: null for all upstreams. Before
+  building a reproducible artifact, replace each null with the full
+  40-character commit SHA you have reviewed. See runtime/upstreams.json
+  for the required format.

@@ -3,36 +3,48 @@
     "capability": "Skill routing",
     "provider": "cc-thinking-skills",
     "local_state": "documented adapter",
-    "acceptance": "routing test including NONE"
+    "acceptance": "routing test including NONE",
+    "acceptance_met": false,
+    "note": "Adapter is documented; acceptance criterion has not been exercised with a live agent run."
   },
   {
     "capability": "Implementation workflow",
     "provider": "obra/superpowers",
     "local_state": "documented adapter",
-    "acceptance": "worktree and TDD live agent run"
+    "acceptance": "worktree and TDD live agent run",
+    "acceptance_met": false,
+    "note": "Adapter is documented; no recorded live agent run with worktree + TDD evidence."
   },
   {
     "capability": "System design",
     "provider": "proyecto26/system-design-skills",
     "local_state": "documented adapter",
-    "acceptance": "design and implementation handoff"
+    "acceptance": "design and implementation handoff",
+    "acceptance_met": false,
+    "note": "Adapter is documented; design-to-implementation handoff has not been recorded."
   },
   {
     "capability": "Architecture diagnosis",
     "provider": "tt-a1i/archify",
     "local_state": "documented adapter",
-    "acceptance": "live code-analysis artifact"
+    "acceptance": "live code-analysis artifact",
+    "acceptance_met": false,
+    "note": "Adapter is documented; a live code-analysis artifact from a real repo has not been recorded."
   },
   {
     "capability": "Performance diagnosis",
     "provider": "Systems Performance",
     "local_state": "mechanism encoded",
-    "acceptance": "repeatable controlled benchmark"
+    "acceptance": "repeatable controlled benchmark",
+    "acceptance_met": false,
+    "note": "Mechanism cards are encoded; a repeatable controlled benchmark has not been run and recorded."
   },
   {
     "capability": "Regression qualification",
     "provider": "local v4.1",
     "local_state": "packaged harness",
-    "acceptance": "real agent paired trial"
+    "acceptance": "real agent paired trial",
+    "acceptance_met": false,
+    "note": "Harness is packaged; a real agent paired trial has not been completed."
   }
 ]

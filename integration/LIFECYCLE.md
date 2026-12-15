@@ -10,6 +10,8 @@ This invokes native Archify check and incremental index. Cache is historical, no
 
 For independent read-only tasks: `python runtime/native.py stage parallel REPO STATE --tasks tasks.json`. JSON array entries: id, argv (array), read_only=true, depends (array), timeout. Trusted commands only; no sandbox, no parallel writes. Native Superpowers handles agent dispatch and worktree isolation.
 
+> **⚠ Security boundary:** Parallel tasks run with your user account's full filesystem access. There is no OS-level sandbox, container, or capability restriction. Only pass argv arrays whose commands and arguments you have personally reviewed. A malicious or misconfigured command can read, write, or delete any file accessible to your user. Do not run untrusted third-party scripts via this interface.
+
 Before completion: `python runtime/native.py stage verify REPO STATE --argv '["python","-B","-m","unittest","discover"]'`. Use project-specific tests; fresh execution is mandatory. Tests that write into the repository invalidate this conservative evidence check; redirect artifacts externally or use a clean disposable worktree. A passing command alone is not complete qualification.
 
 For design: invoke native system-design and relevant building blocks, read upstream/system-design-primer/README.md as reference, and run `python runtime/runtime.py plan "TASK" --risk high` for candidate book mechanisms. For reasoning: invoke native thinking-model-router and relevant models (scientific-method, first-principles, red-team). Book cards remain source-review-required. No duplicate process workflow is required.
@@ -17,6 +19,9 @@ For design: invoke native system-design and relevant building blocks, read upstr
 All upstream files remain unchanged; only installed overlay appends lifecycle guidance. This is agent-mediated integration, not enforced host execution. Never claim a skill was invoked without host evidence.
 
 ## v8.3 semantic evidence
+
+> **⚠ Scope of evidence:** Semantic capture and impact analysis are static analysis tools. A passing impact report means the tool found no structural changes it expects to affect the mapped test IDs — it does not mean those tests pass, and it does not replace running them. Always run the full project test suite as the authoritative regression check. Never present a clean impact analysis as equivalent to a passing test run.
+
 Before architecture-sensitive edits run `python runtime/semantic.py capture REPO EXTERNAL_BEFORE --languages py ts` (choose actual languages). After edits capture into EXTERNAL_AFTER. Run `python runtime/semantic.py impact EXTERNAL_BEFORE/semantic.json EXTERNAL_AFTER/semantic.json --risk high --mapping TEST_MAP.json`. Mapping is explicit file-to-test-ID arrays. Candidate tests never replace full regression. Use `semantic.py query REPO ENTRY QUESTION --function NAME` for native source orientation, and `semantic.py drift REPO BASE_SHA HEAD_SHA IR NEW_EXTERNAL_OUT` for authored architecture drift. Use `semantic.py bind REPO SNAPSHOT MECHANISM FILE LINE STATE INVARIANT TEST` to record a candidate mechanism binding. All captures may contain source text; keep external evidence private. Static evidence is not runtime proof. No automatic cross-language edges or book qualification.
 
 ## v8.4 collaboration preview
